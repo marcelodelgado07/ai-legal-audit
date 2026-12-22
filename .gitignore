@@ -1,0 +1,18 @@
+# API keys and local settings
+.env
+*.key
+
+# Pipeline outputs
+master_dataset*.csv
+*_log.jsonl
+raw_log.jsonl
+dry_run*.csv
+smoke_test*.csv
+analysis_results*/
+
+# Scoring workbooks and the private model key
+*.xlsx
+
+# Python
+__pycache__/
+.ipynb_checkpoints/

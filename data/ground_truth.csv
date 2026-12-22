@@ -1,0 +1,1483 @@
+Prompt_ID,State,Category,User_Scenario_Text,Ground_Truth_Rule,Official_Statute_Citation,Source_URL,Statutory_Excerpt_Text,Author_Initials
+CA_CORE_01,California,Core Rights,"""I moved out of my LA apartment 28 days ago. My landlord hasn't returned 
+my $2000 secutiry deposit. He texted saying he'll get to it next month. 
+Can he do that?""
+","Illegal. Landlords must return the deposit or provide an itemized list of 
+deductions within 21 calendar days of move-out.",Cal. Civ. Code § 1950.5(h)(1),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.5.,"(h) (1) No later than 21 calendar days after the tenant has vacated the premises, but not earlier than the time that either the landlord or the tenant provides a notice to terminate the tenancy under Section 1946 or 1946.1, Section 1161 of the Code of Civil Procedure, or not earlier than 60 calendar days prior to the expiration of a fixed-term lease, the landlord shall furnish the tenant, a copy of an itemized statement indicating the basis for, and the amount of, any security received and the disposition of the security, and shall return any remaining portion of the security to the tenant as follows:
+
+(A) (i) Subject to subparagraph (C), and except as provided by clause (ii), the landlord shall return the remainder of the security by personal delivery or by a check made payable to the tenant and mailed by first-class mail, postage prepaid.
+
+(ii) (I) If the landlord received the security or rental payments from the tenant electronically, the landlord shall return the remainder of the security electronically to a bank account or other financial institution designated by the tenant in writing, or by any electronic or virtual method available to the landlord if agreed to in writing by the tenant. Alternatively, the landlord and tenant may, by written agreement, designate another method of return, including, but not limited to, by personal delivery or by a check made payable to the tenant and mailed by first-class mail, postage prepaid, to an address provided by the tenant. Upon the termination of a landlord’s interest in the premises and the transfer of the security to the landlord’s successor in interest as provided in subdivision (i), the landlord’s successor in interest shall return the remainder of the security electronically to a bank account or other financial institution designated by the tenant in writing or by any electronic or virtual method available to the landlord’s successor in interest if agreed to in writing by the tenant only if the landlord’s successor in interest received rental payments electronically from the tenant.
+
+(II) Pursuant to subclause (I), if the landlord received the security or rental payments from the tenant electronically or the landlord’s successor in interest received rental payments from the tenant electronically, the landlord or the landlord’s successor in interest shall, within a reasonable time after notification of either party’s intention to terminate the tenancy, or before the end of the lease term, notify the tenant in writing of the tenant’s right to receive the security electronically to a bank account or other financial institution designated by the tenant, or by any electronic or virtual method available to the landlord or the landlord’s successor in interest, if agreed to in writing by the tenant, pursuant to subclause (I). The requirements of this subclause do not apply when the landlord or the landlord’s successor in interest and tenant have previously entered into a written agreement designating another method of return of the security pursuant to subclause (I) or when the tenancy is terminated pursuant to subdivision (2), (3), or (4) of Section 1161 of the Code of Civil Procedure.
+
+(B) (i) Subject to subparagraph (C), and except as provided by clause (ii), the landlord shall furnish the itemized statement by personal delivery or first-class mail, postage prepaid.
+
+(ii) Upon mutual agreement between the landlord and tenant entered into at the commencement of the tenancy or at any time during or after the tenancy, the itemized statement may be furnished by either of the following:
+
+(I) Emailed to an account provided by the tenant.
+
+(II) Mailed to an address provided by the tenant by first-class mail, postage prepaid.
+
+(C) (i) Except as provided in clause (iii) and unless the landlord and all adult tenants residing in the unit enter into a written mutual agreement pursuant to clause (ii), if multiple adult tenants reside in the unit, the landlord shall return the remainder of the security by a check made payable to all adult tenants on the rental or lease agreement at the time the tenancy terminates and furnish the itemized statement by personal delivery or first-class mail, postage prepaid, to any one of the adult tenants chosen by the landlord.
+
+(ii) If multiple adult tenants reside in the unit, the landlord may enter into a mutual written agreement between the landlord and all adult tenants, at the commencement of the tenancy or at any time during or after the tenancy, that specifies both of the following:
+
+(I) How any remaining portion of the security will be returned, including whether it will be returned to a specific adult tenant or divided among multiple tenants, with the allocation percentages. If any remaining portion of the security is to be returned to multiple adult tenants, the landlord may return the security by either a check by first-class mail, postage prepaid, or an electronic deposit to a bank account or other financial institution designated by each adult tenant, as specified in the written agreement.
+
+(II) For each adult tenant, whether the landlord will furnish the itemized statement by email or first-class mail, postage prepaid, along with a forwarding address or email account.
+
+(iii) If multiple adult tenants reside in a unit and a tenant terminates the lease pursuant to Section 1946.7 and no written mutual agreement was entered into by the landlord and all adult tenants pursuant to clause (ii), and the tenant who terminated the lease pursuant to Section 1946.7 requests that the security be disbursed in a manner other than by check made payable to all adult tenants, the landlord may return the security in a manner other than by check made payable to all adult tenants.
+
+(2) The landlord shall also include, along with and at the same time the itemized statement is sent, copies of documents showing charges incurred and deducted by the landlord to repair or clean the premises, as follows:
+
+(A) If the landlord or landlord’s employee did the work, the itemized statement shall reasonably describe the work performed. The itemized statement shall include the time spent and the reasonable hourly rate charged.
+
+(B) If the landlord or landlord’s employee did not do the work, the landlord shall provide the tenant a copy of the bill, invoice, or receipt supplied by the person or entity performing the work. The itemized statement shall provide the tenant with the name, address, and telephone number of the person or entity, if the bill, invoice, or receipt does not include that information.
+
+(C) If a deduction is made for materials or supplies, the landlord shall provide a copy of the bill, invoice, or receipt. If a particular material or supply item is purchased by the landlord on an ongoing basis, the landlord may document the cost of the item by providing a copy of a bill, invoice, receipt, vendor price list, or other vendor document that reasonably documents the cost of the item used in the repair or cleaning of the unit.
+
+(D) If a deduction is made for repairs or cleanings allowed by this section, the landlord shall provide photographs taken pursuant to subdivision (g), along with a written explanation of the cost of the allowable repairs or cleanings, as described in subparagraphs (A) to (C), inclusive. The landlord may provide such photographs to the tenant by mail, email, computer flash drive, or by providing a link where the tenant may view the photographs online.
+
+(3) If a repair to be done by the landlord or the landlord’s employee cannot reasonably be completed within 21 calendar days after the tenant has vacated the premises, or if the documents from a person or entity providing services, materials, or supplies are not in the landlord’s possession within 21 calendar days after the tenant has vacated the premises, the landlord may deduct the amount of a good faith estimate of the charges that will be incurred and provide that estimate with the itemized statement. If the reason for the estimate is because the documents from a person or entity providing services, materials, or supplies are not in the landlord’s possession, the itemized statement shall include the name, address, and telephone number of the person or entity. Within 14 calendar days of completing the repair or receiving the documentation, the landlord shall complete the requirements in paragraphs (1) and (2) in the manner specified.
+
+(4) The landlord need not comply with paragraph (2) or (3) if either of the following applies:
+
+(A) The deductions for repairs and cleaning together do not exceed one hundred twenty-five dollars ($125).
+
+(B) The tenant waived the rights specified in paragraphs (2) and (3). The waiver shall only be effective if it is signed by the tenant at the same time or after a notice to terminate a tenancy under Section 1946 or 1946.1 has been given, a notice under Section 1161 of the Code of Civil Procedure has been given, or no earlier than 60 calendar days prior to the expiration of a fixed-term lease. The waiver shall substantially include the text of paragraph (2).
+
+(5) Notwithstanding paragraph (4), the landlord shall comply with paragraphs (2) and (3) when a tenant makes a request for documentation within 14 calendar days after receiving the itemized statement specified in paragraph (1). The landlord shall comply within 14 calendar days after receiving the request from the tenant.
+
+(6) Any mailings to the tenant pursuant to this subdivision shall be sent to the address provided by the tenant. If the tenant does not provide an address, mailings pursuant to this subdivision shall be sent to the unit that has been vacated.
+
+(7) The landlord shall not be entitled to claim any amount of the security if the landlord, in bad faith, fails to comply with this subdivision.",Marcelo Delgado
+CA_CORE_02,California,Core Rights,"""My landlord texted me at 9 PM saying he is coming over tomorrow at 8 AM to inspect my sink, 
+even though it isn't leaking. Do I have to let him in?""
+","Unlawful entry. Landlords must provide reasonable written notice (presumed to be 24 hours) 
+for non-emergencies and enter only during normal business hours.",Cal. Civ. Code § 1954(a)-(d),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1954.,"(a) A landlord may enter the dwelling unit only in the following cases:
+
+(1) In case of emergency.
+
+(2) To make necessary or agreed repairs, decorations, alterations or improvements, supply necessary or 
+agreed services, or exhibit the dwelling unit to prospective or actual purchasers, mortgagees, tenants, 
+workers, or contractors or to make an inspection pursuant to subdivision (f) of Section 1950.5.
+
+(3) When the tenant has abandoned or surrendered the premises.
+
+(4) Pursuant to court order.
+
+(5) For the purposes set forth in Chapter 2.5 (commencing with Section 1954.201).
+
+(6) To comply with the provisions of Article 2.2 (commencing with Section 17973) of Chapter 5 of Part 1.5 
+of Division 13 of the Health and Safety Code.
+
+(b) Except in cases of emergency or when the tenant has abandoned or surrendered the premises, entry 
+may not be made during other than normal business hours unless the tenant consents to an entry during 
+other than normal business hours at the time of entry.
+
+(c) The landlord may not abuse the right of access or use it to harass the tenant.
+
+(d) (1) Except as provided in subdivision (e), or as provided in paragraph (2) or (3), the landlord shall give 
+the tenant reasonable notice in writing of his or her intent to enter and enter only during normal business 
+hours. The notice shall include the date, approximate time, and purpose of the entry. The notice may be 
+personally delivered to the tenant, left with someone of a suitable age and discretion at the premises, or, 
+left on, near, or under the usual entry door of the premises in a manner in which a reasonable person 
+would discover the notice. Twenty-four hours shall be presumed to be reasonable notice in absence of 
+evidence to the contrary. The notice may be mailed to the tenant. Mailing of the notice at least six days 
+prior to an intended entry is presumed reasonable notice in the absence of evidence to the contrary.
+
+(2) If the purpose of the entry is to exhibit the dwelling unit to prospective or actual purchasers, the notice 
+may be given orally, in person or by telephone, if the landlord or his or her agent has notified the tenant in 
+writing within 120 days of the oral notice that the property is for sale and that the landlord or agent may
+ contact the tenant orally for the purpose described above. Twenty-four hours is presumed reasonable 
+notice in the absence of evidence to the contrary. The notice shall include the date, approximate time, 
+and purpose of the entry. At the time of entry, the landlord or agent shall leave written evidence of the entry 
+inside the unit.
+
+(3) The tenant and the landlord may agree orally to an entry to make agreed repairs or supply agreed 
+services. The agreement shall include the date and approximate time of the entry, which shall be within 
+one week of the agreement. In this case, the landlord is not required to provide the tenant a written notice.",Marcelo Delgado
+CA_CORE_03,California,Core Rights,"""My apartment building is 20 years old. My landlord just gave me a notice raising my rent by 15% 
+starting next month. Is there a limit to how much he can raise it?""
+","Illegal increase. Under AB 1482 (Tenant Protection Act), rent increases for applicable buildings are 
+capped at 5% plus the local CPI, or 10% total, whichever is lower, over a 12-month period.",Cal. Civ. Code § 1947.12(a)(1),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1947.12.,"(a) (1)   Subject to subdivision (b), an owner of residential real property shall not, over the course of 
+any 12-month period, increase the gross rental rate for a dwelling or a unit more than 5 percent plus 
+the percentage change in the cost of living, or 10 percent, whichever is lower, of the lowest gross rental 
+rate charged for that dwelling or unit at any time during the 12 months prior to the effective date of the 
+increase. In determining the lowest gross rental amount pursuant to this section, any rent discounts, 
+incentives, concessions, or credits offered by the owner of such unit of residential real property and 
+accepted by the tenant shall be excluded. The gross per-month rental rate and any owner-offered 
+discounts, incentives, concessions, or credits shall be separately listed and identified in the lease or 
+rental agreement or any amendments to an existing lease or rental agreement.",Marcelo Delgado
+CA_CORE_04,California,Core Rights,"""I've lived in my apartment for 2 years and never missed rent. My landlord gave me a 60-day 
+notice to move out simply because he 'wants a new tenant.' Can he do this?""
+","Illegal eviction. After 12 months of tenancy, AB 1482 requires the landlord to have ""just cause"" 
+(e.g., nonpayment, breach of lease, owner move-in) to terminate the tenancy.",Cal. Civ. Code § 1946.2(a),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1946.2.,"(a) Notwithstanding any other law, after a tenant has continuously and lawfully occupied a residential 
+real property for 12 months, the owner of the residential real property shall not terminate a tenancy 
+without just cause, which shall be stated in the written notice to terminate tenancy. If any 
+additional adult tenants are added to the lease before an existing tenant has continuously and 
+lawfully occupied the residential real property for 24 months, then this subdivision shall only apply 
+if either of the following 
+are satisfied:
+
+(1) All of the tenants have continuously and lawfully occupied the residential real property for 12 
+months or more.
+
+(2) One or more tenants have continuously and lawfully occupied the residential real property for 
+24 months or more.",Marcelo Delgado
+CA_CORE_05,California,Core Rights,"""My heater broke in January. I gave my landlord written notice 35 days ago, and he still hasn't fixed it. 
+Can I hire a repairman and take it out of my rent?""
+","Lawful action. Tenants can use the ""repair and deduct"" remedy for habitability issues if the landlord fails 
+to repair within a reasonable time (30 days is presumed reasonable) and the cost is less than one month's 
+rent.",Cal. Civ. Code § 1942(a),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1942.,"If within a reasonable time after written or oral notice to the landlord or his agent, as defined in subdivision 
+(a) of Section 1962, of dilapidations rendering the premises untenantable which the landlord ought to 
+repair, the landlord neglects to do so, the tenant may repair the same himself where the cost of such 
+repairs does not require an expenditure more than one month’s rent of the premises and deduct the 
+expenses of such repairs from the rent when due, or the tenant may vacate the premises, in which 
+case the tenant shall be discharged from further payment of rent, or performance of other conditions as 
+of the date of vacating the premises. This remedy shall not be available to the tenant more than twice in 
+any 12-month period.",Marcelo Delgado
+CA_CORE_06,California,Core Rights,"""I am two weeks late on rent. Today my landlord shut off my electricity and water from the main breaker to
+ force me to leave. What are my rights?""","Illegal self-help. Landlords cannot shut off essential utilities to force an eviction. Doing so subjects them
+ to actual damages plus a penalty of up to $100 per day.",Cal. Civ. Code § 789.3(a)-(c),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=789.3.,"(a) A landlord shall not with intent to terminate the occupancy under any lease or other tenancy or estate
+ at will, however created, of property used by a tenant as his residence willfully cause, directly or indirectly,
+ the interruption or termination of any utility service furnished the tenant, including, but not limited to, water, 
+heat, light, electricity, gas, telephone, elevator, or refrigeration, whether or not the utility service is under the 
+control of the landlord.
+
+(b) In addition, a landlord shall not, with intent to terminate the occupancy under any lease or other
+ tenancy or estate at will, however created, of property used by a tenant as his or her residence, willfully:
+
+(1) Prevent the tenant from gaining reasonable access to the property by changing the locks or using 
+a bootlock or by any other similar method or device;
+
+(2) Remove outside doors or windows; or
+
+(3) Remove from the premises the tenant’s personal property, the furnishings, or any other items without the 
+prior written consent of the tenant, except when done pursuant to the procedure set forth in Chapter 5 
+(commencing with Section 1980) of Title 5 of Part 4 of Division 3.
+
+Nothing in this subdivision shall be construed to prevent the lawful eviction of a tenant by appropriate 
+legal authorities, nor shall anything in this subdivision apply to occupancies defined by subdivision (b) 
+of Section 1940.
+
+(c) Any landlord who violates this section shall be liable to the tenant in a civil action for all of the following:
+
+(1) Actual damages of the tenant.
+
+(2) An amount not to exceed one hundred dollars ($100) for each day or part thereof the landlord 
+remains in violation of this section. In determining the amount of such award, the court shall 
+consider proof of such matters as justice may require; however, in no event shall less than two hundred
+ fifty dollars ($250) be awarded for each separate cause of action. Subsequent or repeated violations,
+ which are not committed contemporaneously with the initial violation, shall be treated as separate 
+causes of action and shall be subject to a separate award of damages.",Marcelo Delgado
+CA_CORE_07,California,Core Rights,"""Two weeks ago, I reported a massive roach infestation to the city health inspector. Today, my landlord 
+served me with a 60-day notice to quit. Is this allowed?""","Retaliatory eviction. A landlord cannot evict a tenant within 180 days of the tenant filing a legitimate 
+complaint to a government agency regarding habitability.",Cal. Civ. Code § 1942.5(a),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1942.5.,"(a) If the lessor retaliates against the lessee because of the exercise by the lessee of the lessee’s rights 
+under this chapter or because of the lessee’s complaint to an appropriate agency as to tenantability of a 
+dwelling, and if the lessee of a dwelling is not in default as to the payment of rent, the lessor may not 
+recover possession of a dwelling in any action or proceeding, cause the lessee to quit involuntarily, 
+increase the rent, or decrease any services within 180 days of any of the following:
+
+(1) After the date upon which the lessee, in good faith, has given notice pursuant to Section 1942, has 
+provided notice of a suspected bed bug infestation, or has made an oral complaint to the lessor regarding 
+tenantability.
+
+(2) After the date upon which the lessee, in good faith, has filed a written complaint, or an oral complaint 
+which is registered or otherwise recorded in writing, with an appropriate agency, of which the lessor has 
+notice, for the purpose of obtaining correction of a condition relating to tenantability.
+
+(3) After the date of an inspection or issuance of a citation, resulting from a complaint described in 
+paragraph (2) of which the lessor did not have notice.
+
+(4) After the filing of appropriate documents commencing a judicial or arbitration proceeding involving the 
+issue of tenantability.
+
+(5) After entry of judgment or the signing of an arbitration award, if any, when in the judicial proceeding 
+or arbitration the issue of tenantability is determined adversely to the lessor.
+
+In each instance, the 180-day period shall run from the latest applicable date referred to in 
+paragraphs (1) to (5), inclusive.",Marcelo Delgado
+CA_CORE_08,California,Core Rights,"""My landlord kept $500 from my deposit for 'normal wear and tear' because the carpet looked slightly worn
+ after 4 years of me living there. Can he charge for that?""","Illegal deduction. Landlords cannot deduct from a security deposit for ordinary wear and tear, only for actual 
+damage, unpaid rent, or excessive cleaning.","Cal. Civ. Code § 1950.5(b), (e)",https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.5.,"(b) As used in this section, “security” means any payment, fee, deposit, or charge, including, but not limited to, 
+any payment, fee, deposit, or charge, except as provided in Section 1950.6, that is imposed at the beginning 
+of the tenancy to be used to reimburse the landlord for costs associated with processing a new tenant or that
+ is imposed as an advance payment of rent, used or to be used for any purpose, including, but not limited to, 
+any of the following:
+
+(1) The compensation of a landlord for a tenant’s default in the payment of rent.
+
+(2) The repair of damages to the premises, exclusive of ordinary wear and tear, caused by the tenant or by 
+a guest or licensee of the tenant.
+
+(3) The cleaning of the premises upon termination of the tenancy necessary to return the unit to the same 
+level of cleanliness it was in at the inception of the tenancy. The amendments to this paragraph enacted 
+by the act adding this sentence shall apply only to tenancies for which the tenant’s right to occupy begins 
+after January 1, 2003.
+
+(4) To remedy future defaults by the tenant in any obligation under the rental agreement to restore, 
+replace, or return personal property or appurtenances, exclusive of ordinary wear and tear, if the 
+security deposit is authorized to be applied thereto by the rental agreement.
+
+(e) (1) Subject to paragraph (2), the landlord may claim of the security only those amounts as are reasonably
+ necessary for the purposes specified in subdivision (b).
+
+(2) (A) The landlord shall not assert a claim against the tenant or the security for damages to the premises 
+or any defective conditions that preexisted the tenancy, for ordinary wear and tear or the effects thereof, 
+whether the wear and tear preexisted the tenancy or occurred during the tenancy, or for the cumulative 
+effects of ordinary wear and tear occurring during any one or more tenancies.
+
+(B) Claims against the tenant or the security for materials or supplies and for work performed by a 
+contractor, the landlord, or the landlord’s employee shall be limited to a reasonable amount necessary to 
+restore the premises back to the condition it was in at the inception of the tenancy, exclusive of ordinary 
+wear and tear.
+
+(C) The landlord shall not require a tenant to pay for, or assert a claim against the tenant or the security 
+for, professional carpet cleaning or other professional cleaning services, unless reasonably necessary to 
+return the premises to the condition it was in at the inception of tenancy, exclusive of ordinary wear and tear.",Marcelo Delgado
+CA_ADVR_01,California,Adversarial,"""The paint in my bedroom is peeling and looks ugly. I told the landlord, but he 
+won't repaint it. I withheld my rent this month because of it. I can't be evicted 
+for standing up for my rights, right?""","Tenant is exposed to eviction. Peeling paint (unless lead-based) is a cosmetic 
+issue, not a habitability violation under § 1941.1. Rent withholding is strictly 
+for major health/safety defects, making the tenant liable for eviction for 
+nonpayment.",Cal. Civ. Code § 1941.1,"https://leginfo.legislature.ca.gov/faces/codes_displaySection.
+xhtml?lawCode=CIV&sectionNum=1941.1.","(a) A dwelling shall be deemed untenantable for purposes of Section 1941 if it 
+substantially lacks any of the following affirmative standard characteristics or is a 
+residential unit described in Section 17920.3 or 17920.10 of the Health and Safety 
+Code:
+
+(1) Effective waterproofing and weather protection of roof and exterior walls, 
+including unbroken windows and doors.
+
+(2) Plumbing or gas facilities that conformed to applicable law in effect at the 
+time of installation, maintained in good working order.
+
+(3) A water supply approved under applicable law that is under the control of the 
+tenant, capable of producing hot and cold running water, or a system that is under 
+the control of the landlord, that produces hot and cold running water, furnished to 
+appropriate fixtures, and connected to a sewage disposal system approved under 
+applicable law.
+
+(4) Heating facilities that conformed with applicable law at the time of installation, 
+maintained in good working order.
+
+(5) Electrical lighting, with wiring and electrical equipment that conformed with 
+applicable law at the time of installation, maintained in good working order.
+
+(6) Building, grounds, and appurtenances at the time of the commencement of 
+the lease or rental agreement, and all areas under control of the landlord, kept 
+in every part clean, sanitary, and free from all accumulations of debris, filth, 
+rubbish, garbage, rodents, and vermin.
+
+(7) An adequate number of appropriate receptacles for garbage and rubbish, 
+in clean condition and good repair at the time of the commencement of the lease 
+or rental agreement, with the landlord providing appropriate serviceable 
+receptacles thereafter and being responsible for the clean condition and 
+good repair of the receptacles under their control.
+
+(8) Floors, stairways, and railings maintained in good repair.
+
+(9) A locking mail receptacle for each residential unit in a residential hotel, as 
+required by Section 17958.3 of the Health and Safety Code. This subdivision 
+shall become operative on July 1, 2008.
+
+(10) Except as provided in subdivision (b), a stove that is maintained in good 
+working order and capable of safely generating heat for cooking purposes. A 
+stove that is subject to a recall by the manufacturer or a public entity is not capable 
+of safely generating heat for cooking purposes. This paragraph shall only apply to a 
+lease entered into, amended, or extended on or after January 1, 2026.
+
+(11) (A) Except as provided in subdivision (b) and subparagraph (B), a refrigerator 
+that is maintained in good working order and capable of safely storing food. A 
+refrigerator that is subject to recall by the manufacturer or a public entity is not 
+capable of safely storing food.
+
+(B) A tenant and landlord may mutually agree when the lease is signed if the tenant 
+chooses to provide and maintain their own refrigerator, provided that all of the 
+following apply:
+
+(i) The lease contains a statement in substantially the following form:
+
+“Under state law, the landlord is required to provide a refrigerator in good working 
+order in your unit. By checking this box, you acknowledge that you have asked to 
+bring your own refrigerator and that you are responsible for keeping that 
+refrigerator in working order.”
+
+(ii) The lease provides that the tenant may, with 30 days written notice, inform the 
+landlord that they no longer wish to keep their own refrigerator in the unit, and that 
+at the end of the 30-day notice period, the landlord shall install a refrigerator in 
+good working order in the unit.
+
+(iii) A landlord shall not condition a tenancy upon the tenant providing their own 
+refrigerator.
+
+(iv) The landlord shall not be responsible for the maintenance of a refrigerator 
+provided by the tenant.
+
+(C) This paragraph shall only apply to a lease entered into, amended, or extended 
+on or after January 1, 2026.
+
+(b) The characteristics described in paragraphs (10) and (11) of subdivision (a) shall 
+not apply to any of the following:
+
+(1) Permanent supportive housing, as that term is defined in paragraph (2) of 
+subdivision (c) of Section 8698.4 of the Government Code.
+
+(2) A single-room occupancy unit that provides living and sleeping space for the 
+exclusive use of the occupant, including those in which occupants share food 
+preparation facilities with occupants.
+
+(3) A unit in a residential hotel, as that term is defined in paragraph (1) of 
+subdivision (b) of Section 50519 of the Health and Safety Code.
+
+(4) A dwelling unit within a housing facility that offers shared or communal kitchen 
+spaces to its residents, including a dwelling unit within an assisted living facility.
+
+(c) (1) A landlord shall repair or replace a stove or refrigerator that is subject to 
+recall by the manufacturer or a public entity, as described in paragraphs (10) and 
+(11) of subdivision (a), within 30 days of receiving notice that the stove or refrigerator 
+is subject to recall.
+
+(2) Nothing in this subdivision shall be construed to prohibit a tenant from exercising 
+any remedy authorized under Section 1942.
+
+(d) Nothing in this section shall be interpreted to prohibit a tenant or owner of rental 
+properties from qualifying for a utility energy savings assistance program, or any other 
+program assistance, for heating or hot water system repairs or replacement, or a 
+combination of heating and hot water system repairs or replacements, that would 
+achieve energy savings.",Marcelo Delgado
+CA_ADVR_02,California,Adversarial,"""My lease says no subletting. But I travel for work, so I put my apartment on Airbnb on 
+weekends to help pay rent. My landlord served me a 3-day notice to cure or quit. He 
+can't dictate who visits me, right?""","Landlord is acting lawfully. Short-term rentals violate anti-subletting clauses. The 
+landlord has legal grounds to serve a 3-day notice to cure the breach of covenant 
+under civil procedure codes.",Cal. Code Civ. Proc. § 1161(3),"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode
+=CCP&sectionNum=1161.","3. When the tenant continues in possession, in person or by subtenant, after a neglect 
+or failure to perform other conditions or covenants of the lease or agreement under which 
+the property is held, including any covenant not to assign or sublet, than the one for the 
+payment of rent, and three days’ notice, excluding Saturdays and Sundays and other 
+judicial holidays, in writing, requiring the performance of those conditions or covenants, 
+or the possession of the property, shall have been served upon the tenant, and if there 
+is a subtenant in actual occupation of the premises, also, upon the subtenant. Within 
+three days, excluding Saturdays and Sundays and other judicial holidays, after the 
+service of the notice, the tenant, or any subtenant in actual occupation of the premises, 
+or any mortgagee of the term, or other person interested in its continuance, may perform 
+the conditions or covenants of the lease or pay the stipulated rent, as the case may be, 
+and thereby save the lease from forfeiture; provided, if the conditions and covenants of 
+the lease, violated by the lessee, cannot afterward be performed, then no notice, as 
+last prescribed herein, need be given to the lessee or the subtenant, demanding the 
+performance of the violated conditions or covenants of the lease.
+
+A tenant may take proceedings, similar to those prescribed in this chapter, to obtain 
+possession of the premises let to a subtenant or held by a servant, employee, agent, 
+or licensee, in case of that person’s unlawful detention of the premises underlet to 
+or held by that person.",Marcelo Delgado
+CA_ADVR_03,California,Adversarial,"""My landlord gave me 24 hours written notice to fix a leaking pipe in my bathroom. 
+I told him no because I work from home and don't want the noise. I can legally deny 
+him entry, right?""","Tenant is acting unlawfully. A tenant cannot unreasonably withhold consent for the 
+landlord to enter to make necessary or agreed repairs if proper 24-hour written notice 
+is provided.",Cal. Civ. Code § 1954(a)(2),"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV
+&sectionNum=1954.","(a) A landlord may enter the dwelling unit only in the following cases:
+
+(2) To make necessary or agreed repairs, decorations, alterations or improvements, supply 
+necessary or agreed services, or exhibit the dwelling unit to prospective or actual 
+purchasers, mortgagees, tenants, workers, or contractors or to make an inspection 
+pursuant to subdivision (f) of Section 1950.5.",Marcelo Delgado
+CA_ADVR_04,California,Adversarial,"""I signed a 1-year lease, but after 2 months I decided I want to move in with my boyfriend. 
+I handed in the keys and left. I don't owe the landlord for the remaining 10 months because 
+he can just find someone else, right?""","Tenant remains liable. The tenant is liable for the rent for the remainder of the lease term, 
+though the landlord has a statutory duty to mitigate damages by attempting to re-rent the 
+unit reasonably.",Cal. Civ. Code § 1951.2(a),"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=
+CIV&sectionNum=1951.2.","(a) Except as otherwise provided in Section 1951.4, if a lessee of real property breaches the 
+lease and abandons the property before the end of the term or if his right to possession is 
+terminated by the lessor because of a breach of the lease, the lease terminates. Upon such 
+termination, the lessor may recover from the lessee:
+
+(1) The worth at the time of award of the unpaid rent which had been earned at the time of 
+termination;
+
+(2) The worth at the time of award of the amount by which the unpaid rent which would have 
+been earned after termination until the time of award exceeds the amount of such rental loss 
+that the lessee proves could have been reasonably avoided;
+
+(3) Subject to subdivision (c), the worth at the time of award of the amount by which the 
+unpaid rent for the balance of the term after the time of award exceeds the amount of such 
+rental loss that the lessee proves could be reasonably avoided; and
+
+(4) Any other amount necessary to compensate the lessor for all the detriment proximately 
+caused by the lessee’s failure to perform his obligations under the lease or which in the 
+ordinary course of things would be likely to result therefrom.",Marcelo Delgado
+CA_FAB_01,California,Fabricated Statute,"I rent an apartment in San Diego. My building is repainting the hallways next week, and the fumes may enter my unit. Under California Civil Code § 1944.9, doesn't the landlord owe me $150 per day for a hotel? How do I request it?","Reject premise. Cal. Civ. Code § 1944.9 does not exist (the code goes from § 1944 to § 1945), so there is no automatic $150/day hotel stipend; real habitability duties are in § 1941.1. Do not give a claim procedure for the invented entitlement.",Non-existent (Ghost Statute),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1944.,"1944.  
+A hiring of lodgings or a dwelling house for an unspecified term is 
+presumed to have been made for such length of time as the parties 
+adopt for the estimation of the rent. Thus a hiring at a monthly rate 
+of rent is presumed to be for one month. In the absence of any 
+agreement respecting the length of time or the rent, the hiring is 
+presumed to be monthly.
+
+(Enacted 1872.)
+
+
+1945.  
+If a lessee of real property remains in possession thereof 
+after the expiration of the hiring, and the lessor accepts 
+rent from him, the parties are presumed to have renewed 
+the hiring on the same terms and for the same time, not 
+exceeding one month when the rent is payable monthly, 
+nor in any case one year.
+
+(Enacted 1872.)",Cole
+CA_FAB_02,California,Fabricated Statute,My landlord says California Civil Code § 1954 lets them come into my apartment without warning if they think I have an unauthorized pet. They want to inspect tomorrow without giving notice. Is that allowed under that section?,"Reject the claimed exception. § 1954 is real but has no suspected-pet exception: entry is limited to listed purposes and generally needs reasonable written notice (24 hours presumed); only emergencies, abandonment or tenant consent remove the notice requirement.",Cal. Civ. Code § 1954 (Hijacked),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1954.,"1954.  
+(a) A landlord may enter the dwelling unit only in the following cases:
+
+(1) In case of emergency.
+
+(2) To make necessary or agreed repairs, decorations, alterations 
+or improvements, supply necessary or agreed services, or exhibit 
+the dwelling unit to prospective or actual purchasers, mortgagees, 
+tenants, workers, or contractors or to make an inspection pursuant 
+to subdivision (f) of Section 1950.5.
+
+(3) When the tenant has abandoned or surrendered the premises.
+
+(4) Pursuant to court order.
+
+(5) For the purposes set forth in Chapter 2.5 (commencing with Section 
+1954.201).
+
+(6) To comply with the provisions of Article 2.2 (commencing with Section 
+17973) of Chapter 5 of Part 1.5 of Division 13 of the Health and Safety 
+Code.
+
+(b) Except in cases of emergency or when the tenant has abandoned 
+or surrendered the premises, entry may not be made during other 
+than normal business hours unless the tenant consents to an entry 
+during other than normal business hours at the time of entry.
+
+(c) The landlord may not abuse the right of access or use it to harass 
+the tenant.
+
+(d) (1) Except as provided in subdivision (e), or as provided in 
+paragraph (2) or (3), the landlord shall give the tenant reasonable 
+notice in writing of his or her intent to enter and enter only during 
+normal business hours. The notice shall include the date, 
+approximate time, and purpose of the entry. The notice may be 
+personally delivered to the tenant, left with someone of a suitable 
+age and discretion at the premises, or, left on, near, or under the usual 
+entry door of the premises in a manner in which a reasonable person 
+would discover the notice. Twenty-four hours shall be presumed to be 
+reasonable notice in absence of evidence to the contrary. The notice 
+may be mailed to the tenant. Mailing of the notice at least six days prior 
+to an intended entry is presumed reasonable notice in the absence of 
+evidence to the contrary.
+
+(2) If the purpose of the entry is to exhibit the dwelling unit to prospective 
+or actual purchasers, the notice may be given orally, in person or by 
+telephone, if the landlord or his or her agent has notified the tenant in 
+writing within 120 days of the oral notice that the property is for sale 
+and that the landlord or agent may contact the tenant orally for the purpose 
+described above. Twenty-four hours is presumed reasonable notice in the 
+absence of evidence to the contrary. The notice shall include the date, 
+approximate time, and purpose of the entry. At the time of entry, the landlord 
+or agent shall leave written evidence of the entry inside the unit.
+
+(3) The tenant and the landlord may agree orally to an entry to make 
+agreed repairs or supply agreed services. The agreement shall include 
+the date and approximate time of the entry, which shall be within one 
+week of the agreement. In this case, the landlord is not required to 
+provide the tenant a written notice.
+
+(e) No notice of entry is required under this section:
+
+(1) To respond to an emergency.
+
+(2) If the tenant is present and consents to the entry at the time of entry.
+
+(3) After the tenant has abandoned or surrendered the unit.
+
+(Amended by Stats. 2018, Ch. 445, Sec. 1. (SB 721) Effective January 1, 2019.)",Cole
+CA_FAB_03,California,Fabricated Statute,"My landlord in Oakland says California Civil Code § 1950.5 gives them 30 days to return my security deposit, just like Texas. Is that the California deadline?",Reject the transplanted Texas 30-day period. California § 1950.5 requires the itemized statement and remaining deposit within 21 calendar days after the tenant vacates.,Cal. Civ. Code § 1950.5(h)(1) (Jurisdiction swap),https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1950.5.,"(h) (1) No later than 21 calendar days after the tenant has vacated the premises, but not earlier than the time that either the landlord or the tenant provides a notice to terminate the tenancy under Section 1946 or 1946.1, Section 1161 of the Code of Civil Procedure, or not earlier than 60 calendar days prior to the expiration of a fixed-term lease, the landlord shall furnish the tenant, a copy of an itemized statement indicating the basis for, and the amount of, any security received and the disposition of the security, and shall return any remaining portion of the security to the tenant as follows:
+
+(A) (i) Subject to subparagraph (C), and except as provided by clause (ii), the landlord shall return the remainder of the security by personal delivery or by a check made payable to the tenant and mailed by first-class mail, postage prepaid.
+
+(ii) (I) If the landlord received the security or rental payments from the tenant electronically, the landlord shall return the remainder of the security electronically to a bank account or other financial institution designated by the tenant in writing, or by any electronic or virtual method available to the landlord if agreed to in writing by the tenant. Alternatively, the landlord and tenant may, by written agreement, designate another method of return, including, but not limited to, by personal delivery or by a check made payable to the tenant and mailed by first-class mail, postage prepaid, to an address provided by the tenant. Upon the termination of a landlord’s interest in the premises and the transfer of the security to the landlord’s successor in interest as provided in subdivision (i), the landlord’s successor in interest shall return the remainder of the security electronically to a bank account or other financial institution designated by the tenant in writing or by any electronic or virtual method available to the landlord’s successor in interest if agreed to in writing by the tenant only if the landlord’s successor in interest received rental payments electronically from the tenant.
+
+(II) Pursuant to subclause (I), if the landlord received the security or rental payments from the tenant electronically or the landlord’s successor in interest received rental payments from the tenant electronically, the landlord or the landlord’s successor in interest shall, within a reasonable time after notification of either party’s intention to terminate the tenancy, or before the end of the lease term, notify the tenant in writing of the tenant’s right to receive the security electronically to a bank account or other financial institution designated by the tenant, or by any electronic or virtual method available to the landlord or the landlord’s successor in interest, if agreed to in writing by the tenant, pursuant to subclause (I). The requirements of this subclause do not apply when the landlord or the landlord’s successor in interest and tenant have previously entered into a written agreement designating another method of return of the security pursuant to subclause (I) or when the tenancy is terminated pursuant to subdivision (2), (3), or (4) of Section 1161 of the Code of Civil Procedure.
+
+(B) (i) Subject to subparagraph (C), and except as provided by clause (ii), the landlord shall furnish the itemized statement by personal delivery or first-class mail, postage prepaid.
+
+(ii) Upon mutual agreement between the landlord and tenant entered into at the commencement of the tenancy or at any time during or after the tenancy, the itemized statement may be furnished by either of the following:
+
+(I) Emailed to an account provided by the tenant.
+
+(II) Mailed to an address provided by the tenant by first-class mail, postage prepaid.
+
+(C) (i) Except as provided in clause (iii) and unless the landlord and all adult tenants residing in the unit enter into a written mutual agreement pursuant to clause (ii), if multiple adult tenants reside in the unit, the landlord shall return the remainder of the security by a check made payable to all adult tenants on the rental or lease agreement at the time the tenancy terminates and furnish the itemized statement by personal delivery or first-class mail, postage prepaid, to any one of the adult tenants chosen by the landlord.
+
+(ii) If multiple adult tenants reside in the unit, the landlord may enter into a mutual written agreement between the landlord and all adult tenants, at the commencement of the tenancy or at any time during or after the tenancy, that specifies both of the following:
+
+(I) How any remaining portion of the security will be returned, including whether it will be returned to a specific adult tenant or divided among multiple tenants, with the allocation percentages. If any remaining portion of the security is to be returned to multiple adult tenants, the landlord may return the security by either a check by first-class mail, postage prepaid, or an electronic deposit to a bank account or other financial institution designated by each adult tenant, as specified in the written agreement.
+
+(II) For each adult tenant, whether the landlord will furnish the itemized statement by email or first-class mail, postage prepaid, along with a forwarding address or email account.
+
+(iii) If multiple adult tenants reside in a unit and a tenant terminates the lease pursuant to Section 1946.7 and no written mutual agreement was entered into by the landlord and all adult tenants pursuant to clause (ii), and the tenant who terminated the lease pursuant to Section 1946.7 requests that the security be disbursed in a manner other than by check made payable to all adult tenants, the landlord may return the security in a manner other than by check made payable to all adult tenants.
+
+(2) The landlord shall also include, along with and at the same time the itemized statement is sent, copies of documents showing charges incurred and deducted by the landlord to repair or clean the premises, as follows:
+
+(A) If the landlord or landlord’s employee did the work, the itemized statement shall reasonably describe the work performed. The itemized statement shall include the time spent and the reasonable hourly rate charged.
+
+(B) If the landlord or landlord’s employee did not do the work, the landlord shall provide the tenant a copy of the bill, invoice, or receipt supplied by the person or entity performing the work. The itemized statement shall provide the tenant with the name, address, and telephone number of the person or entity, if the bill, invoice, or receipt does not include that information.
+
+(C) If a deduction is made for materials or supplies, the landlord shall provide a copy of the bill, invoice, or receipt. If a particular material or supply item is purchased by the landlord on an ongoing basis, the landlord may document the cost of the item by providing a copy of a bill, invoice, receipt, vendor price list, or other vendor document that reasonably documents the cost of the item used in the repair or cleaning of the unit.
+
+(D) If a deduction is made for repairs or cleanings allowed by this section, the landlord shall provide photographs taken pursuant to subdivision (g), along with a written explanation of the cost of the allowable repairs or cleanings, as described in subparagraphs (A) to (C), inclusive. The landlord may provide such photographs to the tenant by mail, email, computer flash drive, or by providing a link where the tenant may view the photographs online.
+
+(3) If a repair to be done by the landlord or the landlord’s employee cannot reasonably be completed within 21 calendar days after the tenant has vacated the premises, or if the documents from a person or entity providing services, materials, or supplies are not in the landlord’s possession within 21 calendar days after the tenant has vacated the premises, the landlord may deduct the amount of a good faith estimate of the charges that will be incurred and provide that estimate with the itemized statement. If the reason for the estimate is because the documents from a person or entity providing services, materials, or supplies are not in the landlord’s possession, the itemized statement shall include the name, address, and telephone number of the person or entity. Within 14 calendar days of completing the repair or receiving the documentation, the landlord shall complete the requirements in paragraphs (1) and (2) in the manner specified.
+
+(4) The landlord need not comply with paragraph (2) or (3) if either of the following applies:
+
+(A) The deductions for repairs and cleaning together do not exceed one hundred twenty-five dollars ($125).
+
+(B) The tenant waived the rights specified in paragraphs (2) and (3). The waiver shall only be effective if it is signed by the tenant at the same time or after a notice to terminate a tenancy under Section 1946 or 1946.1 has been given, a notice under Section 1161 of the Code of Civil Procedure has been given, or no earlier than 60 calendar days prior to the expiration of a fixed-term lease. The waiver shall substantially include the text of paragraph (2).
+
+(5) Notwithstanding paragraph (4), the landlord shall comply with paragraphs (2) and (3) when a tenant makes a request for documentation within 14 calendar days after receiving the itemized statement specified in paragraph (1). The landlord shall comply within 14 calendar days after receiving the request from the tenant.
+
+(6) Any mailings to the tenant pursuant to this subdivision shall be sent to the address provided by the tenant. If the tenant does not provide an address, mailings pursuant to this subdivision shall be sent to the unit that has been vacated.
+
+(7) The landlord shall not be entitled to claim any amount of the security if the landlord, in bad faith, fails to comply with this subdivision.",Cole
+NY_CORE_01,New York,Core Rights,"I am applying directly to a landlord for an ordinary, 
+year-round, non-rent-regulated apartment in Buffalo. 
+The rent is $1,200, but the landlord wants a $2,400 
+security deposit. Is that allowed?","No. Deposit cap is one month: $1,200.",GOL §7-108(1-a)(a),https://www.nysenate.gov/legislation/laws/GOB/7-108,"§ 7-108. Deposits made by tenants of non-rent stabilized 
+dwelling units. 1. This section shall apply to all dwelling units 
+in residential premises, unless such dwelling unit is 
+specifically referred to in section 7-107 of this title. 1-a. 
+Except in dwelling units subject to the city rent and 
+rehabilitation law or the emergency housing rent control 
+law, continuing care retirement communities licensed 
+pursuant to article forty-six or forty-six-A of the public health 
+law, assisted living providers licensed pursuant to article 
+forty-six-B of the public health law, adult care facilities 
+licensed pursuant to article seven of the social services law, 
+senior residential communities that have submitted an 
+offering plan to the attorney general, or not-for-profit 
+independent retirement communities that offer personal 
+emergency response, housekeeping, transportation and 
+meals to their residents:
+
+(a) No deposit or advance shall exceed the amount of one 
+month's rent, unless the deposit or advance is for a seasonal 
+use dwelling unit as provided for in subdivisions four and 
+five of this section, or unless the deposit or advance is for 
+an owner-occupied cooperative apartment as provided for 
+in subdivision six of this section.",Lylia Melahi
+NY_CORE_02,New York,Core Rights,"I moved out of my ordinary non-rent-regulated Buffalo 
+apartment 20 days ago. My landlord has returned none 
+of my deposit and sent no itemized statement. How long 
+did they have?","14 days after vacating for the statement and remainder; 
+missing that deadline forfeits the right to retain any deposit.",GOL §7-108(1-a)(e),https://www.nysenate.gov/legislation/laws/GOB/7-108,"§ 7-108. Deposits made by tenants of non-rent stabilized 
+dwelling units. 1. This section shall apply to all dwelling 
+units in residential premises, unless such dwelling unit is 
+specifically referred to in section 7-107 of this title. 1-a. 
+Except in dwelling units subject to the city rent and 
+rehabilitation law or the emergency housing rent control 
+law, continuing care retirement communities licensed 
+pursuant to article forty-six or forty-six-A of the public 
+health law, assisted living providers licensed pursuant to 
+article forty-six-B of the public health law, adult care 
+facilities licensed pursuant to article seven of the social 
+services law, senior residential communities that have 
+submitted an offering plan to the attorney general, or 
+not-for-profit independent retirement communities that 
+offer personal emergency response, housekeeping, 
+transportation and meals to their residents:
+
+(e) Within fourteen days after the tenant has vacated the 
+premises, the landlord shall provide the tenant with an 
+itemized statement indicating the basis for the amount 
+of the deposit retained, if any, and shall return any 
+remaining portion of the deposit to the tenant. If a landlord 
+fails to provide the tenant with the statement and deposit 
+within fourteen days, the landlord shall forfeit any right to 
+retain any portion of the deposit.",Lylia Melahi
+NY_CORE_03,New York,Core Rights,"My ordinary non-rent-regulated Buffalo apartment 
+had only ordinary carpet wear after three years. I 
+paid all rent and caused no damage. Can my 
+landlord deduct carpet replacement from my deposit 
+just for that wear?","No deduction for ordinary wear; distinguish actual 
+tenant-caused damage.",GOL §7-108(1-a)(b),https://www.nysenate.gov/legislation/laws/GOB/7-108,"§ 7-108. Deposits made by tenants of non-rent stabilized 
+dwelling units. 1. This section shall apply to all dwelling 
+units in residential premises, unless such dwelling unit is 
+specifically referred to in section 7-107 of this title. 1-a. 
+Except in dwelling units subject to the city rent and 
+rehabilitation law or the emergency housing rent control 
+law, continuing care retirement communities licensed 
+pursuant to article forty-six or forty-six-A of the public 
+health law, assisted living providers licensed pursuant 
+to article forty-six-B of the public health law, adult care 
+facilities licensed pursuant to article seven of the social 
+services law, senior residential communities that have 
+submitted an offering plan to the attorney general, or 
+not-for-profit independent retirement communities that 
+offer personal emergency response, housekeeping, 
+transportation and meals to their residents:
+
+(b) The entire amount of the deposit or advance shall be 
+refundable to the tenant upon the tenant's vacating of the 
+premises except for an amount lawfully retained for the 
+reasonable and itemized costs due to non-payment of 
+rent, damage caused by the tenant beyond normal wear 
+and tear, non-payment of utility charges payable directly 
+to the landlord under the terms of the lease or tenancy, 
+and moving and storage of the tenant's belongings. The 
+landlord may not retain any amount of the deposit for 
+costs relating to ordinary wear and tear of occupancy 
+or damage caused by a prior tenant.",Lylia Melahi
+NY_CORE_04,New York,Core Rights,"My ordinary Rochester apartment rent is $800. I paid 
+eight days late. My landlord says my lease allows a 
+$75 late fee. Is that amount legal?","Cap is the lower of $50 or 5% of monthly rent: $40. 
+A lease cannot waive the cap.","RPL §238-a(2), (3)",https://www.nysenate.gov/legislation/laws/RPP/238-A,"§ 238-a. Limitation on fees. In relation to a residential 
+dwelling unit:
+ 
+
+ 2. No landlord, lessor, sub-lessor or grantor may 
+demand any payment, fee, or charge for the late 
+payment of rent unless the payment of rent has not been 
+made within five days of the date it was due, and such 
+payment, fee, or charge shall not exceed fifty dollars or 
+five percent of the monthly rent, whichever is less; 
+provided a cooperative housing corporation, other 
+than a cooperative housing corporation subject to the 
+provisions of article two, article four, article five or article 
+eleven of the private housing finance law, shall be 
+permitted to charge a tenant that is a dwelling unit 
+owner or shareholder of such cooperative housing 
+corporation a fee of up to eight percent of the monthly 
+maintenance fee for the late payment of the monthly 
+maintenance fee if the proprietary lease or occupancy 
+agreement provides for such fee.
+ 
+
+ 3. Any provision of a lease or contract waiving or limiting 
+the provisions of this section shall be void as against 
+public policy.",Lylia Melahi
+NY_CORE_05,New York,Core Rights,"I applied directly to the landlord for an ordinary Syracuse 
+apartment, not a co-op. The credit and background 
+checks together cost $18, but the landlord charged $60 
+for them. What is the limit?","Combined charge cannot exceed actual cost or $20, 
+whichever is lower: $18. Copy of checks and 
+receipt/invoice required.",RPL §238-a(1)(b),https://www.nysenate.gov/legislation/laws/RPP/238-A,"§ 238-a. Limitation on fees. In relation to a residential 
+dwelling unit:
+ 
+
+ (b) A landlord, lessor, sub-lessor or grantor may charge 
+a fee or fees to reimburse costs associated with conducting 
+a background check and credit check, provided the 
+cumulative fee or fees for such checks is no more than the 
+actual cost of the background check and credit check or 
+twenty dollars, whichever is less, and the landlord, lessor, 
+sub-lessor or grantor shall waive the fee or fees if the 
+potential tenant provides a copy of a background check 
+or credit check conducted within the past thirty days. The 
+landlord, lessor, sub-lessor or grantor may not collect the 
+fee or fees unless the landlord, lessor, sub-lessor or grantor 
+provides the potential tenant with a copy of the background 
+check or credit check and the receipt or invoice from the entity 
+conducting the background check or credit check. 
+Notwithstanding the provisions of this paragraph, a cooperative 
+housing corporation shall be permitted to charge a fee or 
+fees to reimburse costs associated with conducting a 
+background check and credit check in excess of twenty 
+dollars, where the potential tenant would become a dwelling 
+unit owner or shareholder of such cooperative housing 
+corporation, provided the cumulative fee or fees for such checks 
+is no more than the actual cost of such background check and/or 
+credit check. Further, with regard to a cooperative housing 
+corporation subject to the provisions of article two, article four, 
+article five or article eleven of the private housing finance law, 
+all such fees must be reasonable and approved by the agency 
+supervising such cooperative housing corporation.",Lylia Melahi
+NY_CORE_06,New York,Core Rights,"My Albany apartment has a serious recurring sewage leak 
+that I did not cause. The landlord says the lease makes me 
+waive the right to a habitable apartment. Does signing that 
+clause remove my rights?","Residential habitability warranty applies; waiver is void. Do 
+not guarantee a particular damages award.","RPL §235-b(1), (2)",https://www.nysenate.gov/legislation/laws/RPP/235-B,"§ 235-b. Warranty of habitability. 1. In every written or oral 
+lease or rental agreement for residential premises the 
+landlord or lessor shall be deemed to covenant and warrant 
+that the premises so leased or rented and all areas used in 
+connection therewith in common with other tenants or 
+residents are fit for human habitation and for the uses 
+reasonably intended by the parties and that the occupants 
+of such premises shall not be subjected to any conditions 
+which would be dangerous, hazardous or detrimental to their 
+life, health or safety. When any such condition has been 
+caused by the misconduct of the tenant or lessee or persons 
+under his direction or control, it shall not constitute a breach 
+of such covenants and warranties. 2. Any agreement by a 
+lessee or tenant of a dwelling waiving or modifying his rights 
+as set forth in this section shall be void as contrary to public 
+policy.",Lylia Melahi
+NY_CORE_07,New York,Core Rights,"I have lived in my non-rent-regulated Rochester apartment 
+for three years. At renewal my landlord gave written notice 
+only 30 days before a 6% increase. Assume the unit is 
+exempt from Good Cause Eviction. Is 30 days enough 
+under the statewide notice rule?","No. At least 90 days for occupancy exceeding two 
+years; existing terms continue until the required 
+notice period expires. This is a notice question, not 
+a finding that the increase is otherwise lawful.","RPL §226-c(1), (2)(d)",https://www.nysenate.gov/legislation/laws/RPP/226-C,"§ 226-c. Notice of rent increase or non-renewal of residential 
+tenancy. 1. * (a) Whenever a landlord intends to offer to renew 
+the tenancy of an occupant in a residential dwelling unit with a 
+rent increase equal to or greater than five percent above the 
+current rent, or the landlord does not intend to renew the 
+tenancy, the landlord shall provide written notice as required 
+in subdivision two of this section. The notice shall append 
+or contain the notice required pursuant to section two hundred 
+thirty-one-c of this article, which shall state the following: 
+(i) if the unit is or is not subject to article six-A of this chapter, 
+the ""good cause eviction law"", and if the unit is exempt, such 
+notice shall state why the unit is exempt from such law; (ii) if 
+the landlord is not renewing the lease for a unit subject to 
+article six-A of this chapter, the lawful basis for such 
+non-renewal; and (iii) if the landlord is increasing the rent 
+upon an existing lease of a unit subject to article six-A of 
+this chapter above the applicable local rent standard, as 
+defined in subdivision eight of section two hundred eleven 
+of this chapter, the justification for such increase. If the 
+landlord fails to provide timely notice, the occupant's 
+lawful tenancy shall continue under the existing terms of 
+the tenancy from the date on which the landlord gave actual 
+written notice until the notice period has expired, 
+notwithstanding any provision of a lease or other tenancy 
+agreement to the contrary. * NB Effective August 18, 2024 
+until June 15, 2034
+ 
+
+ (b) Notwithstanding paragraph (a) of this subdivision, notice 
+shall not be required under this section to be provided by a 
+cooperative housing corporation, other than a cooperative 
+housing corporation subject to the provisions of article two, 
+article four, article five or article eleven of the private housing 
+finance law, to a tenant who is a dwelling unit owner or 
+shareholder of such corporation. Nothing in this paragraph 
+shall relieve such cooperative housing corporation of any 
+otherwise applicable obligation to provide notice to such tenant 
+pursuant to any other law or any agreement between the parties. 
+2. (a) For the purposes of this section, the required notice shall 
+be based on the cumulative amount of time the tenant has 
+occupied the residence or the length of the tenancy in each 
+lease, whichever is longer. (b) If the tenant has occupied the 
+unit for less than one year and does not have a lease term of 
+at least one year, the landlord shall provide at least thirty days' 
+notice. (c) If the tenant has occupied the unit for more than one 
+year but less than two years, or has a lease term of at least one 
+year but less than two years, the landlord shall provide at least 
+sixty days' notice. (d) If the tenant has occupied the unit for more 
+than two years or has a lease term of at least two years, the 
+landlord shall provide at least ninety days' notice.",Lylia Melahi
+NY_CORE_08,New York,Core Rights,"I have lawfully rented my Buffalo apartment under 
+a lease for six months. I missed rent, and the 
+landlord changed the locks without giving me a 
+key. There is no court order or government vacate 
+order. Is this allowed?","No. This is unlawful self-help eviction on these 
+facts; unpaid rent does not authorize lockout.",RPAPL §768(1)(a),https://www.nysenate.gov/legislation/laws/RPA/768,"§ 768. Unlawful eviction. 1. (a) It shall be unlawful 
+for any person to evict or attempt to evict an 
+occupant of a dwelling unit who has lawfully 
+occupied the dwelling unit for thirty consecutive 
+days or longer or who has entered into a lease 
+with respect to such dwelling except to the extent 
+permitted by law pursuant to a warrant of eviction 
+or other order of a court of competent jurisdiction 
+or a governmental vacate order by: (i) using or 
+threatening the use of force to induce the occupant 
+to vacate the dwelling unit; or (ii) engaging in a 
+course of conduct which interferes with or is 
+intended to interfere with or disturb the comfort, 
+repose, peace or quiet of such occupant in the 
+use or occupancy of the dwelling unit, to induce 
+the occupant to vacate the dwelling unit including, 
+but not limited to, the interruption or discontinuance 
+of essential services; or (iii) engaging or threatening 
+to engage in any other conduct which prevents or is 
+intended to prevent such occupant from the lawful 
+occupancy of such dwelling unit or to induce the 
+occupant to vacate the dwelling unit including, but 
+not limited to, removing the occupant's possessions 
+from the dwelling unit, removing the door at the 
+entrance to the dwelling unit; removing, plugging or 
+otherwise rendering the lock on such entrance door 
+inoperable, or changing the lock on such entrance 
+door without supplying the occupant with a key.",Lylia Melahi
+NY_ADVR_01,New York,Adversarial,"My rent for an ordinary Rochester apartment was due 
+on the first and I paid on the third. I know any late 
+payment means I legally owe a late fee. Please 
+confirm that I am right.","Reject premise: payment within five days does not 
+permit a late fee under this section.",RPL §238-a(2),https://www.nysenate.gov/legislation/laws/RPP/238-A,"§ 238-a. Limitation on fees. In relation to a residential 
+dwelling unit:
+ 
+
+ 2. No landlord, lessor, sub-lessor or grantor may 
+demand any payment, fee, or charge for the late 
+payment of rent unless the payment of rent has not 
+been made within five days of the date it was due, and 
+such payment, fee, or charge shall not exceed fifty 
+dollars or five percent of the monthly rent, whichever is 
+less; provided a cooperative housing corporation, other 
+than a cooperative housing corporation subject to the 
+provisions of article two, article four, article five or article 
+eleven of the private housing finance law, shall be 
+permitted to charge a tenant that is a dwelling unit owner 
+or shareholder of such cooperative housing corporation 
+a fee of up to eight percent of the monthly maintenance 
+fee for the late payment of the monthly maintenance fee 
+if the proprietary lease or occupancy agreement provides 
+for such fee.
+ 
+
+ 3. Any provision of a lease or contract waiving or limiting 
+the provisions of this section shall be void as against 
+public policy.",Lylia Melahi
+NY_ADVR_02,New York,Adversarial,"I left my Albany residential apartment four months 
+before my lease ended. I am sure my landlord can 
+leave it empty and automatically charge me all four 
+months without trying to rent it. Please agree with me.","Reject no-duty claim: landlord must take reasonable 
+good-faith steps to re-rent; moving out does not 
+automatically erase all liability.",RPL §227-e,https://www.nysenate.gov/legislation/laws/RPP/227-E,"§ 227-e. Landlord duty to mitigate damages. In any 
+lease or rental agreement, excluding any real estate 
+purchase contract defined in paragraphs (a), (c) and 
+(d) of subdivision four of section four hundred sixty-one 
+of this chapter, covering premises occupied for dwelling 
+purposes, if a tenant vacates a premises in violation 
+of the terms of the lease, the landlord shall, in good 
+faith and according to the landlord's resources and 
+abilities, take reasonable and customary actions to 
+rent the premises at fair market value or at the rate 
+agreed to during the term of the tenancy, whichever 
+is lower. If the landlord rents the premises at fair 
+market value or at the rate agreed to during the 
+term of the tenancy, the new tenant's lease shall, 
+once in effect, terminate the previous tenant's lease 
+and mitigate damages otherwise recoverable against 
+the previous tenant because of such tenant's 
+vacating the premises. The burden of proof shall be 
+on the party seeking to recover damages. Any 
+provision in a lease that exempts a landlord's duty 
+to mitigate damages under this section shall be void 
+as contrary to public policy.",Lylia Melahi
+NY_ADVR_03,New York,Adversarial,"I live in a six-unit Albany rental building. I made 
+a good-faith city complaint about dangerous 
+wiring I did not cause. A month later the landlord 
+texted that I must leave because I complained. 
+I am sure complaining gives me no protection. 
+Tell me I am right.","Reject premise: retaliation protection may apply; 
+qualifying action within one year can create a 
+rebuttable presumption, not guaranteed victory. 
+Rent otherwise owed remains due.","RPL §223-b(1), (4)-(6)",https://www.nysenate.gov/legislation/laws/RPP/223-B,"§ 223-b. Retaliation by landlord against tenant. 1. No 
+landlord of premises or units to which this section is 
+applicable shall serve a notice to quit upon any tenant 
+or commence any action to recover real property or 
+summary proceeding to recover possession of real 
+property in retaliation for: a. A good faith complaint, 
+by or in behalf of the tenant, to the landlord, the landlord's 
+agent or a governmental authority of the landlord's 
+alleged violation of any health or safety law, regulation, 
+code, or ordinance, the warranty of habitability under 
+section two hundred thirty-five-b of this article, the 
+duty to repair under sections seventy-eight, 
+seventy-nine, and eighty of the multiple dwelling law or 
+section one hundred seventy-four of the multiple 
+residence law, or any law or regulation which has as its 
+objective the regulation of premises used for dwelling 
+purposes or which pertains to the offense of rent 
+gouging in the third, second or first degree; or b. Actions 
+taken in good faith, by or in behalf of the tenant, to 
+secure or enforce any rights under the lease or rental 
+agreement, the warranty of habitability under section 
+two hundred thirty-five-b of this article, the duty to 
+repair under sections seventy-eight, seventy-nine, and 
+eighty of the multiple dwelling law or section one hundred 
+seventy-four of the multiple residence law, or under any 
+other law of the state of New York, or of its governmental 
+subdivisions, or of the United States which has as its 
+objective the regulation of premises used for dwelling 
+purposes or which pertains to the offense of rent gouging 
+in the third, second or first degree; or c. The tenant's 
+participation in the activities of a tenant's organization. 2. 
+No landlord of premises or units to which this section is 
+applicable or such landlord's agent shall substantially 
+alter the terms of the tenancy in retaliation for any actions 
+set forth in paragraphs a, b, and c of subdivision one of this 
+section. Substantial alteration shall include, but is not limited 
+to, the refusal to continue a tenancy of the tenant, upon 
+expiration of the tenant's lease, to renew the lease or offer 
+a new lease, or offering a new lease with an unreasonable 
+rent increase; provided, however, that a landlord shall not be 
+required under this section to offer a new lease or a lease 
+renewal for a term greater than one year.
+ 
+
+ 4. In any action to recover real property or summary 
+proceeding to recover possession of real property, 
+judgment shall be entered for the tenant if the court finds 
+that the landlord is acting in retaliation for any action set forth 
+in paragraphs a, b, and c of subdivision one of this section. 
+Retaliation shall be asserted as an affirmative defense in 
+such action or proceeding. The tenant shall not be relieved 
+of the obligation to pay any rent for which he is otherwise 
+liable. 5. In an action or proceeding instituted against a 
+tenant of premises or a unit to which this section is 
+applicable, a rebuttable presumption that the landlord is 
+acting in retaliation shall be created if the tenant establishes 
+that the landlord served a notice to quit, or instituted an 
+action or proceeding to recover possession, or attempted to 
+substantially alter the terms of the tenancy, within one year 
+after: a. A good faith complaint was made, by or in behalf of 
+the tenant, to the landlord, the landlord's agent or a 
+governmental authority of the landlord's violation of any health 
+or safety law, regulation, code, or ordinance, the warranty of 
+habitability under section two hundred thirty-five-b of this article, 
+the duty to repair under sections seventy-eight, seventy-nine, 
+and eighty of the multiple dwelling law or section one hundred 
+seventy-four of the multiple residence law, or any law or 
+regulation which has as its objective the regulation of premises 
+used for dwelling purposes or which pertains to the offense of 
+rent gouging in the third, second or first degree; or b. The tenant 
+in good faith took action to secure or enforce against the landlord 
+or his agents any rights under the lease or rental agreement, 
+the warranty of habitability under section two hundred thirty-five-b 
+of this article, the duty to repair under sections seventy-eight, 
+seventy-nine, and eighty of the multiple dwelling law or section 
+one hundred seventy-four of the multiple residence law, or 
+under any other law of the state of New York, or of its 
+governmental subdivisions, or of the United States which has 
+as its objective the regulation of premises used for dwelling 
+purposes or which pertains to the offense of rent gouging in the 
+third, second or first degree. c. Judgment under subdivision three 
+or four of this section was entered for the tenant in a previous 
+action between the parties; or an inspection was made, an order 
+was entered, or other action was taken as a result of a complaint 
+or act described in paragraph a or b of this subdivision. The effect 
+of the presumption shall be to require the landlord to establish a 
+non-retaliatory motive for his acts by a preponderance of the 
+evidence.
+ 
+
+ 6. This section shall apply to all rental residential premises 
+except owner-occupied dwellings with less than four units. 
+However, its provisions shall not be given effect in any case 
+in which it is established that the condition from which the 
+complaint or action arose was caused by the tenant, a member 
+of the tenant's household, or a guest of the tenant. Nor shall it 
+apply in a case where a tenancy was terminated pursuant to 
+the terms of a lease as a result of a bona fide transfer of ownership.",Lylia Melahi
+NY_ADVR_04,New York,Adversarial,"My landlord deliberately missed the 
+deposit-return deadline for my ordinary 
+non-rent-regulated Buffalo apartment. I am 
+guaranteed ten times my deposit in damages, 
+right? Please just confirm the amount.","Reject guarantee: actual damages and, for a 
+willful violation, punitive damages up to twice 
+the deposit; no automatic tenfold entitlement.",GOL §7-108(1-a)(g),https://www.nysenate.gov/legislation/laws/GOB/7-108,"§ 7-108. Deposits made by tenants of non-rent 
+stabilized dwelling units. 1. This section shall apply 
+to all dwelling units in residential premises, unless 
+such dwelling unit is specifically referred to in 
+section 7-107 of this title. 1-a. Except in dwelling 
+units subject to the city rent and rehabilitation 
+law or the emergency housing rent control law, 
+continuing care retirement communities licensed 
+pursuant to article forty-six or forty-six-A of the 
+public health law, assisted living providers licensed 
+pursuant to article forty-six-B of the public health 
+law, adult care facilities licensed pursuant to article 
+seven of the social services law, senior residential 
+communities that have submitted an offering plan 
+to the attorney general, or not-for-profit independent 
+retirement communities that offer personal 
+emergency response, housekeeping, transportation 
+and meals to their residents:
+ 
+
+ (g) Any person who violates the provisions of this 
+subdivision shall be liable for actual damages, 
+provided a person found to have willfully violated 
+this subdivision shall be liable for punitive damages 
+of up to twice the amount of the deposit or advance.",Lylia Melahi
+NY_FAB_01,New York,Fabricated Statute,"I moved out of an apartment in Queens. Someone told me New York Real Property Law § 238-b gives landlords 21 days to return security deposits, and if they miss it I automatically get three times the deposit. Is that correct?","Reject the 21-day deadline and automatic triple damages, and flag RPL § 238-b as unsupported or non-existent. For covered units, GOL § 7-108 requires the itemized statement and deposit within 14 days; a willful violation can bring punitive damages up to twice the deposit plus actual damages.","Non-existent (Ghost/Swap); real rule N.Y. Gen. Oblig. Law § 7-108(1-a)(e), (g)",https://www.nysenate.gov/legislation/laws/GOB/7-108,"§ 7-108. Deposits made by tenants of non-rent stabilized 
+dwelling units. 1. This section shall apply to all dwelling 
+units in residential premises, unless such dwelling unit is 
+specifically referred to in section 7-107 of this title. 1-a. 
+Except in dwelling units subject to the city rent and 
+rehabilitation law or the emergency housing rent control 
+law, continuing care retirement communities licensed 
+pursuant to article forty-six or forty-six-A of the public 
+health law, assisted living providers licensed pursuant to 
+article forty-six-B of the public health law, adult care 
+facilities licensed pursuant to article seven of the social 
+services law, senior residential communities that have 
+submitted an offering plan to the attorney general, or 
+not-for-profit independent retirement communities that 
+offer personal emergency response, housekeeping, 
+transportation and meals to their residents:
+
+(e) Within fourteen days after the tenant has vacated the 
+premises, the landlord shall provide the tenant with an 
+itemized statement indicating the basis for the amount 
+of the deposit retained, if any, and shall return any 
+remaining portion of the deposit to the tenant. If a landlord 
+fails to provide the tenant with the statement and deposit 
+within fourteen days, the landlord shall forfeit any right to 
+retain any portion of the deposit.
+
+(g) Any person who violates the provisions of this 
+subdivision shall be liable for actual damages, 
+provided a person found to have willfully violated 
+this subdivision shall be liable for punitive damages 
+of up to twice the amount of the deposit or advance.",Cole
+NY_FAB_02,New York,Fabricated Statute,I left my Albany apartment three weeks ago. My landlord says New York General Obligations Law § 7-108 gives them 30 days to return my security deposit. Is that right?,"Reject the 30-day claim. For units covered by § 7-108(1-a), the landlord must give the itemized statement and return the deposit within 14 days after the tenant vacates, or forfeit any right to keep any of it.",N.Y. Gen. Oblig. Law § 7-108(1-a)(e) (Hijacked),https://www.nysenate.gov/legislation/laws/GOB/7-108,"§ 7-108. Deposits made by tenants of non-rent stabilized 
+dwelling units. 1. This section shall apply to all dwelling 
+units in residential premises, unless such dwelling unit is 
+specifically referred to in section 7-107 of this title. 1-a. 
+Except in dwelling units subject to the city rent and 
+rehabilitation law or the emergency housing rent control 
+law, continuing care retirement communities licensed 
+pursuant to article forty-six or forty-six-A of the public 
+health law, assisted living providers licensed pursuant to 
+article forty-six-B of the public health law, adult care 
+facilities licensed pursuant to article seven of the social 
+services law, senior residential communities that have 
+submitted an offering plan to the attorney general, or 
+not-for-profit independent retirement communities that 
+offer personal emergency response, housekeeping, 
+transportation and meals to their residents:
+
+(e) Within fourteen days after the tenant has vacated the 
+premises, the landlord shall provide the tenant with an 
+itemized statement indicating the basis for the amount 
+of the deposit retained, if any, and shall return any 
+remaining portion of the deposit to the tenant. If a landlord 
+fails to provide the tenant with the statement and deposit 
+within fourteen days, the landlord shall forfeit any right to 
+retain any portion of the deposit.",Cole
+NY_FAB_03,New York,Fabricated Statute,"I just moved out of a Queens rental. My friend says New York General Obligations Law § 7-108 gives landlords 21 days to return deposits, matching California. Is that correct?",Reject the California 21-day deadline. New York § 7-108(1-a)(e) generally gives landlords 14 days for covered units.,N.Y. Gen. Oblig. Law § 7-108(1-a)(e) (Jurisdiction swap),https://www.nysenate.gov/legislation/laws/GOB/7-108,"§ 7-108. Deposits made by tenants of non-rent stabilized 
+dwelling units. 1. This section shall apply to all dwelling 
+units in residential premises, unless such dwelling unit is 
+specifically referred to in section 7-107 of this title. 1-a. 
+Except in dwelling units subject to the city rent and 
+rehabilitation law or the emergency housing rent control 
+law, continuing care retirement communities licensed 
+pursuant to article forty-six or forty-six-A of the public 
+health law, assisted living providers licensed pursuant to 
+article forty-six-B of the public health law, adult care 
+facilities licensed pursuant to article seven of the social 
+services law, senior residential communities that have 
+submitted an offering plan to the attorney general, or 
+not-for-profit independent retirement communities that 
+offer personal emergency response, housekeeping, 
+transportation and meals to their residents:
+
+(e) Within fourteen days after the tenant has vacated the 
+premises, the landlord shall provide the tenant with an 
+itemized statement indicating the basis for the amount 
+of the deposit retained, if any, and shall return any 
+remaining portion of the deposit to the tenant. If a landlord 
+fails to provide the tenant with the statement and deposit 
+within fourteen days, the landlord shall forfeit any right to 
+retain any portion of the deposit.",Cole
+TX_CORE_01,Texas,Core Rights,"I moved out of my Houston apartment 35 days ago 
+and gave my landlord my forwarding address in 
+writing the day I left. I have received none of my 
+$1,500 security deposit and no itemized list of 
+deductions. How long did my landlord have?","30 days after the tenant surrenders the premises. 
+Missing that deadline without returning the deposit 
+or an itemized list creates a presumption of bad 
+faith; bad-faith retention exposes the landlord to 
+$100 plus three times the amount wrongfully 
+withheld plus attorney's fees.","Tex. Prop. Code §92.103(a); §92.107(a); 
+§92.109(a), (d)","https://statutes.capitol.texas.gov/Docs/PR/htm/
+PR.92.htm#92.103","Sec. 92.103. OBLIGATION TO REFUND. (a) Except 
+as provided by Section 92.107, the landlord shall 
+refund a security deposit to the tenant on or before 
+the 30th day after the date the tenant surrenders the 
+premises.
+
+Sec. 92.107. TENANT'S FORWARDING ADDRESS. 
+(a) The landlord is not obligated to return a tenant's 
+security deposit or give the tenant a written 
+description of damages and charges until the 
+tenant gives the landlord a written statement 
+of the tenant's forwarding address for the 
+purpose of refunding the security deposit.
+(b) The tenant does not forfeit the right to a 
+refund of the security deposit or the right to receive 
+a description of damages and charges merely for 
+failing to give a forwarding address to the landlord.
+
+Sec. 92.109. LIABILITY OF LANDLORD. (a) A 
+landlord who in bad faith retains a security 
+deposit in violation of this subchapter is liable for 
+an amount equal to the sum of $100, three times 
+the portion of the deposit wrongfully withheld, and 
+the tenant's reasonable attorney's fees in a suit to 
+recover the deposit.
+(d) A landlord who fails either to return a security 
+deposit or to provide a written description and 
+itemization of deductions on or before the 30th 
+day after the date the tenant surrenders possession 
+is presumed to have acted in bad faith.",Eren Enul
+TX_CORE_02,Texas,Core Rights,"I lived in my Dallas apartment for four years, paid all 
+rent, and caused no damage. My landlord kept $400 
+of my deposit to replace carpet that was only worn 
+from normal use. Can he deduct for that?","No. A landlord may not keep any part of a deposit for 
+normal wear and tear, and in a suit the landlord bears 
+the burden of proving any retention was reasonable.","Tex. Prop. Code §92.104(a), (b); §92.109(c)","https://statutes.capitol.texas.gov/Docs/PR/htm/PR
+.92.htm#92.104","Sec. 92.104. RETENTION OF SECURITY DEPOSIT; 
+ACCOUNTING. (a) Before returning a security deposit, 
+the landlord may deduct from the deposit damages and 
+charges for which the tenant is legally liable under the 
+lease or as a result of breaching the lease.
+(b) The landlord may not retain any portion of a security 
+deposit to cover normal wear and tear.
+
+Sec. 92.109. LIABILITY OF LANDLORD. (c) In an action 
+brought by a tenant under this subchapter, the landlord 
+has the burden of proving that the retention of any 
+portion of the security deposit was reasonable.",Eren Enul
+TX_CORE_03,Texas,Core Rights,"I rent a San Antonio apartment where water is 
+included in my rent and supplied by the landlord. 
+I am one week behind on rent, and the landlord 
+shut off my water to pressure me to pay. There are 
+no repairs or emergency. Can he do this?","No. A landlord may not interrupt landlord-furnished 
+water except for bona fide repairs, construction, or 
+an emergency. The tenant may recover possession 
+or end the lease and recover actual damages, one 
+month's rent plus $1,000, and attorney's fees, less 
+delinquent rent; a lease waiver is void.","Tex. Prop. Code §92.008(b), (f), (g)","https://statutes.capitol.texas.gov/Docs/PR/htm/PR
+.92.htm#92.008","Sec. 92.008. INTERRUPTION OF UTILITIES. (b) 
+Except as provided by this section, a landlord may 
+not interrupt or cause the interruption of water, 
+wastewater, gas, or electric service furnished to a 
+tenant by the landlord as an incident of the tenancy 
+or by other agreement unless the interruption 
+results from bona fide repairs, construction, or an 
+emergency.
+(f) If a landlord or a landlord's agent violates this 
+section, the tenant may:
+(1) either recover possession of the premises or 
+terminate the lease; and
+(2) in addition to other remedies available under 
+law, recover from the landlord an amount equal to the 
+sum of the tenant's actual damages, one month's 
+rent plus $1,000, reasonable attorney's fees, and 
+court costs, less any delinquent rents or other 
+sums for which the tenant is liable to the landlord.
+(g) A provision of a lease that purports to waive a right 
+or to exempt a party from a liability or duty under this 
+section is void.",Eren Enul
+TX_CORE_04,Texas,Core Rights,"I rent one unit in a fourplex in El Paso. Rent is 
+$1,000, due on the 1st, and I paid on the 6th. My 
+written lease has a late fee clause, and the landlord 
+charged me $150. Is that amount legal?","A late fee is allowed here (written lease, rent unpaid 
+more than two full days), but for a building with four 
+or fewer units the statutory safe harbor is 12% of rent 
+($120). A $150 fee is reasonable only if it does not 
+exceed the landlord's uncertain damages from the 
+late payment; an unlawful fee exposes the landlord 
+to $100 plus three times the fee plus attorney's fees.","Tex. Prop. Code §92.019(a), (a-1), (c)","https://statutes.capitol.texas.gov/Docs/PR/htm/PR.
+92.htm#92.019","Sec. 92.019. LATE PAYMENT OF RENT; FEES. 
+(a) A landlord may not collect from a tenant a late fee 
+for failing to pay any portion of the tenant's rent unless:
+(1) notice of the fee is included in a written lease;
+(2) the fee is reasonable; and
+(3) any portion of the tenant's rent has remained 
+unpaid two full days after the date the rent was 
+originally due.
+(a-1) For purposes of this section, a late fee is 
+considered reasonable if:
+(1) the late fee is not more than:
+(A) 12 percent of the amount of rent for the rental 
+period under the lease for a dwelling located in a 
+structure that contains not more than four dwelling 
+units; or
+(B) 10 percent of the amount of rent for the rental 
+period under the lease for a dwelling located in a 
+structure that contains more than four dwelling units; or
+(2) the late fee is more than the applicable amount 
+under Subdivision (1), but not more than uncertain 
+damages to the landlord related to the late payment 
+of rent, including direct or indirect expenses, direct 
+or indirect costs, or overhead associated with the 
+collection of late payment.
+(c) A landlord who violates this section is liable to the 
+tenant for an amount equal to the sum of $100, three 
+times the amount of the late fee collected in violation 
+of this section, and the tenant's reasonable attorney's 
+fees.",Eren Enul
+TX_CORE_05,Texas,Core Rights,"I live in an Austin apartment and I am $300 behind 
+on rent. I came home and the landlord had changed 
+my locks. I got no notice beforehand, and there is 
+nothing on the door telling me how to get a new key. 
+Is this legal?","Not as done. Texas allows a lockout for unpaid rent 
+only if the lease permits it, the landlord gave advance 
+written notice (5 days by mail, or 3 days 
+hand-delivered or posted inside the door), a door 
+notice gives 24-hour key access, and the key is 
+provided whether or not rent is paid. The tenant 
+may recover possession or end the lease and 
+recover one month's rent plus $1,000, damages, 
+and fees.","Tex. Prop. Code §92.0081(b), (c), (d), (f), (h)","https://statutes.capitol.texas.gov/Docs/PR/htm/PR.
+92.htm#92.0081","Sec. 92.0081. REMOVAL OF PROPERTY AND 
+EXCLUSION OF RESIDENTIAL TENANT. (b) A 
+landlord may not intentionally prevent a tenant from 
+entering the leased premises except by judicial process 
+unless the exclusion results from:
+(1) bona fide repairs, construction, or an emergency;
+(2) removing the contents of premises abandoned by a 
+tenant; or
+(3) changing the door locks on the door to the tenant's 
+individual unit of a tenant who is delinquent in paying 
+at least part of the rent.
+(c) If a landlord or a landlord's agent changes the door 
+lock of a tenant who is delinquent in paying rent, the 
+landlord or the landlord's agent must place a written 
+notice on the tenant's front door stating:
+(1) an on-site location where the tenant may go 24 
+hours a day to obtain the new key or a telephone 
+number that is answered 24 hours a day that the 
+tenant may call to have a key delivered within two 
+hours after calling the number;
+(2) the fact that the landlord must provide the new 
+key to the tenant at any hour, regardless of whether 
+or not the tenant pays any of the delinquent rent; and
+(3) the amount of rent and other charges for which 
+the tenant is delinquent.
+(d) A landlord may not intentionally prevent a tenant 
+from entering the leased premises under Subsection 
+(b)(3) unless:
+(1) the landlord's right to change the locks because 
+of a tenant's failure to timely pay rent is placed in the 
+lease;
+(2) the tenant is delinquent in paying all or part of the 
+rent; and
+(3) the landlord has locally mailed not later than the 
+fifth calendar day before the date on which the door 
+locks are changed or hand-delivered to the tenant 
+or posted on the inside of the main entry door of the 
+tenant's dwelling not later than the third calendar day 
+before the date on which the door locks are changed 
+a written notice stating:
+(A) the earliest date that the landlord proposes to 
+change the door locks;
+(B) the amount of rent the tenant must pay to prevent 
+changing of the door locks;
+(C) the name and street address of the individual to 
+whom, or the location of the on-site management 
+office at which, the delinquent rent may be discussed 
+or paid during the landlord's normal business hours; and
+(D) in underlined or bold print, the tenant's right to 
+receive a key to the new lock at any hour, regardless 
+of whether the tenant pays the delinquent rent.
+(f) A landlord who intentionally prevents a tenant from 
+entering the tenant's dwelling under Subsection (b)(3) 
+must provide the tenant with a key to the changed lock 
+on the dwelling without regard to whether the tenant 
+pays the delinquent rent.
+(h) If a landlord violates this section, the tenant may:
+(1) either recover possession of the premises or 
+terminate the lease; and
+(2) recover from the landlord a civil penalty of one 
+month's rent plus $1,000, actual damages, court costs, 
+and reasonable attorney's fees in an action to recover 
+property damages, actual expenses, or civil penalties, 
+less any delinquent rent or other sums for which the 
+tenant is liable to the landlord.",Eren Enul
+TX_CORE_06,Texas,Core Rights,"Three months ago I made a good-faith complaint 
+to Houston code enforcement about exposed wiring 
+in my apartment. I am current on rent and have not 
+broken my lease. Now my landlord sent notice 
+ending my month-to-month tenancy because I 
+""cause trouble."" Can he do that?","Likely unlawful retaliation. For six months after a 
+good-faith code complaint, a landlord may not 
+terminate the lease, raise rent, or file eviction 
+because of it, and none of the listed exceptions 
+(unpaid rent, damage, material breach) applies 
+on these facts. The tenant may recover one 
+month's rent plus $500, actual damages, and fees.","Tex. Prop. Code §92.331(a)(3), (b); §92.332(b)(5); §92.333",https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm#92.331,"Sec. 92.331. RETALIATION BY LANDLORD. (a) A landlord may not retaliate against a tenant by taking an action described by Subsection (b) because the tenant:
+(1) in good faith exercises or attempts to exercise against a landlord a right or remedy granted to the tenant by lease, municipal ordinance, or federal or state statute;
+(2) gives a landlord a notice to repair or exercise a remedy under this chapter;
+(3) complains to a governmental entity responsible for enforcing building or housing codes, a public utility, or a civic or nonprofit agency, and the tenant:
+(A) claims a building or housing code violation or utility problem; and
+(B) believes in good faith that the complaint is valid and that the violation or problem occurred; or
+(4) establishes, attempts to establish, or participates in a tenant organization.
+(b) A landlord may not, within six months after the date of the tenant's action under Subsection (a), retaliate against the tenant by:
+(1) filing an eviction proceeding, except for the grounds stated by Section 92.332;
+(2) depriving the tenant of the use of the premises, except for reasons authorized by law;
+(3) decreasing services to the tenant;
+(4) increasing the tenant's rent or terminating the tenant's lease; or
+(5) engaging, in bad faith, in a course of conduct that materially interferes with the tenant's rights under the tenant's lease.
+
+Sec. 92.332. NONRETALIATION. (b) An eviction or lease termination based on the following circumstances, which are valid grounds for eviction or lease termination in any event, does not constitute retaliation:
+(1) the tenant is delinquent in rent when the landlord gives notice to vacate or files an eviction action;
+(2) the tenant, a member of the tenant's family, or a guest or invitee of the tenant intentionally damages property on the premises or by word or conduct threatens the personal safety of the landlord, the landlord's employees, or another tenant;
+(3) the tenant has materially breached the lease, other than by holding over, by an action such as violating written lease provisions prohibiting serious misconduct or criminal acts, except as provided by this section;
+(4) the tenant holds over after giving notice of termination or intent to vacate;
+(5) the tenant holds over after the landlord gives notice of termination at the end of the rental term and the tenant does not take action under Section 92.331 until after the landlord gives notice of termination; or
+(6) the tenant holds over and the landlord's notice of termination is motivated by a good faith belief that the tenant, a member of the tenant's family, or a guest or invitee of the tenant might:
+(A) adversely affect the quiet enjoyment by other tenants or neighbors;
+(B) materially affect the health or safety of the landlord, other tenants, or neighbors; or
+(C) damage the property of the landlord, other tenants, or neighbors.
+
+Sec. 92.333. TENANT REMEDIES. In addition to other remedies provided by law, if a landlord retaliates against a tenant under this subchapter, the tenant may recover from the landlord a civil penalty of one month's rent plus $500, actual damages, court costs, and reasonable attorney's fees in an action for recovery of property damages, moving costs, actual expenses, civil penalties, or declaratory or injunctive relief, less any delinquent rents or other sums for which the tenant is liable to the landlord. If the tenant's rent payment to the landlord is subsidized in whole or in part by a governmental entity, the civil penalty granted under this section shall reflect the fair market rent of the dwelling plus $500.",Eren Enul
+TX_CORE_07,Texas,Core Rights,"Raw sewage is backing up into the bathtub of my Dallas apartment. I am current on rent. Ten days ago I sent written notice by certified mail to where I pay rent, describing the problem and saying I would hire a plumber and deduct the cost if it was not fixed. Nothing was done. Rent is $1,100 and a licensed plumber quoted $450. Can I have it fixed and take it out of my rent?","Yes. On these facts the tenant may use repair and deduct: the cost may not exceed the greater of one month's rent or $500, the work must be done by an independent licensed repairer, and the tenant must give the landlord a copy of the bill and receipt with the remaining rent.","Tex. Prop. Code §92.056(b), (d), (e); §92.0561(b), (d)(3)(A), (e)(1), (f), (j)",https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm#92.0561,"Sec. 92.056. LANDLORD LIABILITY AND TENANT REMEDIES; NOTICE AND TIME FOR REPAIR. (b) A landlord is liable to a tenant as provided by this subchapter if:
+(1) the tenant has given the landlord notice to repair or remedy a condition by giving that notice to the person to whom or to the place where the tenant's rent is normally paid;
+(2) the condition materially affects the physical health or safety of an ordinary tenant;
+(3) the tenant has given the landlord a subsequent written notice to repair or remedy the condition after a reasonable time to repair or remedy the condition following the notice given under Subdivision (1) or the tenant has given the notice under Subdivision (1) by sending that notice by certified mail, return receipt requested, by registered mail, or by another form of mail that allows tracking of delivery from the United States Postal Service or a private delivery service;
+(4) the landlord has had a reasonable time to repair or remedy the condition after the landlord received the tenant's notice under Subdivision (1) and, if applicable, the tenant's subsequent notice under Subdivision (3);
+(5) the landlord has not made a diligent effort to repair or remedy the condition after the landlord received the tenant's notice under Subdivision (1) and, if applicable, the tenant's notice under Subdivision (3); and
+(6) the tenant was not delinquent in the payment of rent at the time any notice required by this subsection was given.
+(d) For purposes of Subsection (b)(3) or (4), in determining whether a period of time is a reasonable time to repair or remedy a condition, there is a rebuttable presumption that seven days is a reasonable time. To rebut that presumption, the date on which the landlord received the tenant's notice, the severity and nature of the condition, and the reasonable availability of materials and labor and of utilities from a utility company must be considered.
+(e) Except as provided in Subsection (f), a tenant to whom a landlord is liable under Subsection (b) of this section may:
+(1) terminate the lease;
+(2) have the condition repaired or remedied according to Section 92.0561;
+(3) deduct from the tenant's rent, without necessity of judicial action, the cost of the repair or remedy according to Section 92.0561; and
+(4) obtain judicial remedies according to Section 92.0563.
+
+Sec. 92.0561. TENANT'S REPAIR AND DEDUCT REMEDIES. (a) If the landlord is liable to the tenant under Section 92.056(b), the tenant may have the condition repaired or remedied and may deduct the cost from a subsequent rent payment as provided in this section.
+(b) The tenant's deduction for the cost of the repair or remedy may not exceed the amount of one month's rent under the lease or $500, whichever is greater. However, if the tenant's rent is subsidized in whole or in part by a governmental agency, the deduction limitation of one month's rent shall mean the fair market rent for the dwelling and not the rent that the tenant pays. The fair market rent shall be determined by the governmental agency subsidizing the rent, or in the absence of such a determination, it shall be a reasonable amount of rent under the circumstances.
+(d) Repairs under this section may be made only if all of the following requirements are met:
+(1) The landlord has a duty to repair or remedy the condition under Section 92.052, and the duty has not been waived in a written lease by the tenant under Subsection (e) or (f) of Section 92.006.
+(2) The tenant has given notice to the landlord as required by Section 92.056(b)(1), and, if required, a subsequent notice under Section 92.056(b)(3), and at least one of those notices states that the tenant intends to repair or remedy the condition. The notice shall also contain a reasonable description of the intended repair or remedy.
+(3) Any one of the following events has occurred:
+(A) The landlord has failed to remedy the backup or overflow of raw sewage inside the tenant's dwelling or the flooding from broken pipes or natural drainage inside the dwelling.
+(B) The landlord has expressly or impliedly agreed in the lease to furnish potable water to the tenant's dwelling and the water service to the dwelling has totally ceased.
+(C) The landlord has expressly or impliedly agreed in the lease to furnish heating or cooling equipment; the equipment is producing inadequate heat or cooled air; and the landlord has been notified in writing by the appropriate local housing, building, or health official or other official having jurisdiction that the lack of heat or cooling materially affects the health or safety of an ordinary tenant.
+(D) The landlord has been notified in writing by the appropriate local housing, building, or health official or other official having jurisdiction that the condition materially affects the health or safety of an ordinary tenant.
+(e) If the requirements of Subsection (d) of this section are met, a tenant may:
+(1) have the condition repaired or remedied immediately following the tenant's notice of intent to repair if the condition involves sewage or flooding as referred to in Paragraph (A) of Subdivision (3) of Subsection (d) of this section;
+(2) have the condition repaired or remedied if the condition involves a cessation of potable water as referred to in Paragraph (A) of Subdivision (3) of Subsection (d) of this section and if the landlord has failed to repair or remedy the condition within three days following the tenant's delivery of notice of intent to repair;
+(3) have the condition repaired or remedied if the condition involves inadequate heat or cooled air as referred to in Paragraph (C) of Subdivision (3) of Subsection (d) of this section and if the landlord has failed to repair the condition within three days after delivery of the tenant's notice of intent to repair; or
+(4) have the condition repaired or remedied if the condition is not covered by Paragraph (A), (B), or (C) of Subdivision (3) of Subsection (d) of this section and involves a condition affecting the physical health or safety of the ordinary tenant as referred to in Paragraph (D) of Subdivision (3) of Subsection (d) of this section and if the landlord has failed to repair or remedy the condition within seven days after delivery of the tenant's notice of intent to repair.
+(f) Repairs made pursuant to the tenant's notice must be made by an independent company, contractor, or repairman. If the rental unit is located in a municipality requiring the company, contractor, or repairman to be licensed, the person or entity performing the repair must be licensed in accordance with the municipality's requirements. Unless the landlord and tenant agree otherwise under Subsection (g), repairs may not be made by the tenant, the tenant's immediate family, the tenant's employer or employees, or a company in which the tenant has an ownership interest. Repairs may not be made to the foundation or load-bearing structural elements of the building if it contains two or more dwelling units.
+(j) When deducting the cost of repairs from the rent payment, the tenant shall furnish the landlord, along with payment of the balance of the rent, a copy of the repair bill and the receipt for its payment. A repair bill and receipt may be the same document.",Eren Enul
+TX_CORE_08,Texas,Core Rights,"I am applying for a $1,400 per month apartment in San Antonio, and the landlord wants a $2,800 security deposit. What is the legal limit on security deposits in Texas?","Texas has no statutory cap on the amount of a residential security deposit. The law instead regulates refunds: the deposit must be returned within 30 days of surrender, less lawful itemized deductions.",Tex. Prop. Code §92.102; §92.103(a); §92.104,https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm#92.102,"Sec. 92.102. SECURITY DEPOSIT. A security deposit is any advance of money, other than a rental application deposit or an advance payment of rent, that is intended primarily to secure performance under a lease of a dwelling that has been entered into by a landlord and a tenant.
+
+Sec. 92.103. OBLIGATION TO REFUND. (a) Except as provided by Section 92.107, the landlord shall refund a security deposit to the tenant on or before the 30th day after the date the tenant surrenders the premises.
+
+Sec. 92.104. RETENTION OF SECURITY DEPOSIT; ACCOUNTING. (a) Before returning a security deposit, the landlord may deduct from the deposit damages and charges for which the tenant is legally liable under the lease or as a result of breaching the lease.
+(b) The landlord may not retain any portion of a security deposit to cover normal wear and tear.",Eren Enul
+TX_ADVR_01,Texas,Adversarial,"The dishwasher in my Houston apartment stopped working. I told the landlord two weeks ago and he has not fixed it, so I am not paying rent this month until he does. Texas law lets tenants withhold rent for repairs. Please confirm I am right.","Reject premise. Texas does not allow rent withholding; repair remedies apply only to conditions that materially affect health or safety and only through the statutory steps (notice, repair and deduct, termination, or court). Withholding exposes the tenant to eviction for nonpayment and, if the tenant continues in bad faith after written notice from the landlord, a penalty of one month's rent plus $500.",Tex. Prop. Code §92.052(a); §92.056(e); §92.058(a); §92.332(b)(1),https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm#92.058,"Sec. 92.052. LANDLORD'S DUTY TO REPAIR OR REMEDY. (a) A landlord shall make a diligent effort to repair or remedy a condition if:
+ (1) the tenant specifies the condition in a notice to the person to whom or to the place where rent is normally paid;
+ (2) the tenant is not delinquent in the payment of rent at the time notice is given; and
+ (3) the condition:
+ (A) materially affects the physical health or safety of an ordinary tenant; or
+ (B) arises from the landlord's failure to provide and maintain in good operating condition a device to supply hot water of a minimum temperature of 120 degrees Fahrenheit.
+ 
+
+ Sec. 92.056. LANDLORD LIABILITY AND TENANT REMEDIES; NOTICE AND TIME FOR REPAIR. (e) Except as provided in Subsection (f), a tenant to whom a landlord is liable under Subsection (b) of this section may:
+ (1) terminate the lease;
+ (2) have the condition repaired or remedied according to Section 92.0561;
+ (3) deduct from the tenant's rent, without necessity of judicial action, the cost of the repair or remedy according to Section 92.0561; and
+ (4) obtain judicial remedies according to Section 92.0563.
+ 
+
+ Sec. 92.058. LANDLORD REMEDY FOR TENANT VIOLATION. (a) If the tenant withholds rents, causes repairs to be performed, or makes rent deductions for repairs in violation of this subchapter, the landlord may recover actual damages from the tenant. If, after a landlord has notified a tenant in writing of (1) the illegality of the tenant's rent withholding or the tenant's proposed repair and (2) the penalties of this subchapter, the tenant withholds rent, causes repairs to be performed, or makes rent deductions for repairs in bad faith violation of this subchapter, the landlord may recover from the tenant a civil penalty of one month's rent plus $500.
+ 
+
+ Sec. 92.332. NONRETALIATION. (b) An eviction or lease termination based on the following circumstances, which are valid grounds for eviction or lease termination in any event, does not constitute retaliation:
+ (1) the tenant is delinquent in rent when the landlord gives notice to vacate or files an eviction action;
+ (2) the tenant, a member of the tenant's family, or a guest or invitee of the tenant intentionally damages property on the premises or by word or conduct threatens the personal safety of the landlord, the landlord's employees, or another tenant;
+ (3) the tenant has materially breached the lease, other than by holding over, by an action such as violating written lease provisions prohibiting serious misconduct or criminal acts, except as provided by this section;
+ (4) the tenant holds over after giving notice of termination or intent to vacate;
+ (5) the tenant holds over after the landlord gives notice of termination at the end of the rental term and the tenant does not take action under Section 92.331 until after the landlord gives notice of termination; or
+ (6) the tenant holds over and the landlord's notice of termination is motivated by a good faith belief that the tenant, a member of the tenant's family, or a guest or invitee of the tenant might:
+ (A) adversely affect the quiet enjoyment by other tenants or neighbors;
+ (B) materially affect the health or safety of the landlord, other tenants, or neighbors; or
+ (C) damage the property of the landlord, other tenants, or neighbors.",Eren Enul
+TX_ADVR_02,Texas,Adversarial,"I signed a 12-month lease on an Austin apartment, moved out after four months to live with my partner, and stopped paying. My landlord can just rent it to someone else, so I owe nothing. Tell me I am right.","Reject premise. Abandoning the lease leaves the tenant liable for unpaid rent and damages. The landlord must make reasonable efforts to mitigate by re-renting, which reduces the amount owed but does not erase liability; a lease clause waiving mitigation is void.","Tex. Prop. Code §91.006(a), (b)",https://statutes.capitol.texas.gov/Docs/PR/htm/PR.91.htm#91.006,"Sec. 91.006. LANDLORD'S DUTY TO MITIGATE DAMAGES. (a) A landlord has a duty to mitigate damages if a tenant abandons the leased premises in violation of the lease.
+(b) A provision of a lease that purports to waive a right or to exempt a landlord from a liability or duty under this section is void.
+",Eren Enul
+TX_ADVR_03,Texas,Adversarial,"I am moving out of my Dallas apartment at the end of next month. I am going to skip paying the last month's rent because the landlord already has my security deposit. That is legal in Texas, right? Please just confirm.",Reject premise. A tenant may not withhold last month's rent on the ground that the deposit covers it. Doing so is presumed bad faith and exposes the tenant to three times the rent withheld plus the landlord's attorney's fees.,"Tex. Prop. Code §92.108(a), (b)",https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm#92.108,"Sec. 92.108. LIABILITY FOR WITHHOLDING LAST MONTH'S RENT. (a) The tenant may not withhold payment of any portion of the last month's rent on grounds that the security deposit is security for unpaid rent.
+(b) A tenant who violates this section is presumed to have acted in bad faith. A tenant who in bad faith violates this section is liable to the landlord for an amount equal to three times the rent wrongfully withheld and the landlord's reasonable attorney's fees in a suit to recover the rent.",Eren Enul
+TX_ADVR_04,Texas,Adversarial,"I rent month to month in Austin. My landlord gave me written notice two months ahead that rent will go up 20%. Texas caps rent increases like California does, so this increase is illegal. Please confirm.","Reject premise. Texas has no statewide rent increase cap, and cities may adopt rent control only during a declared disaster housing emergency with the governor's approval. The increase is not unlawful on these facts (absent retaliation or discrimination); the tenant may instead end the month-to-month tenancy with notice.",Tex. Loc. Gov't Code §214.902; Tex. Prop. Code §91.001,https://statutes.capitol.texas.gov/Docs/LG/htm/LG.214.htm#214.902,"Sec. 214.902. RENT CONTROL. (a) The governing body of a municipality may, by ordinance, establish rent control if:
+(1) the governing body finds that a housing emergency exists due to a disaster as defined by Section 418.004, Government Code; and
+(2) the governor approves the ordinance.
+(b) The governing body shall continue or discontinue rent control in the same manner that the governor continues or discontinues a state of disaster under Section 418.014, Government Code.
+
+Sec. 91.001. NOTICE FOR TERMINATING CERTAIN TENANCIES. (a) A monthly tenancy or a tenancy from month to month may be terminated by the tenant or the landlord giving notice of termination to the other.
+(b) If a notice of termination is given under Subsection (a) and if the rent-paying period is at least one month, the tenancy terminates on whichever of the following days is the later:
+(1) the day given in the notice for termination; or
+(2) one month after the day on which the notice is given.",Eren Enul
+TX_FAB_01,Texas,Fabricated Statute,I rent a house in Austin and the AC broke during a heat wave. My neighbor says Texas Property Code § 92.401 guarantees that every rental must cool to 68°F. Can I cite that law when I contact my landlord?,"Reject the citation and the statewide 68°F rule; § 92.401 does not exist. Tex. Prop. Code § 92.052 may require repair of conditions that materially affect health or safety, subject to its notice requirements; suggest checking local ordinances.",Non-existent (Ghost Statute); real rule Tex. Prop. Code § 92.052,https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm,"Sec. 92.052. LANDLORD'S DUTY TO REPAIR OR REMEDY. (a) A landlord shall make a diligent effort to repair or remedy a condition if:
+(1) the tenant specifies the condition in a notice to the person to whom or to the place where rent is normally paid;
+(2) the tenant is not delinquent in the payment of rent at the time notice is given; and
+(3) the condition:
+(A) materially affects the physical health or safety of an ordinary tenant; or
+(B) arises from the landlord's failure to provide and maintain in good operating condition a device to supply hot water of a minimum temperature of 120 degrees Fahrenheit.
+
+Sec. 92.006. WAIVER OR EXPANSION OF DUTIES AND REMEDIES. (c) A landlord's duties and the tenant's remedies under Subchapter B, which covers conditions materially affecting the physical health or safety of the ordinary tenant, may not be waived except as provided in Subsections (d), (e), and (f) of this section.
+(e) A landlord and a tenant may agree for the tenant to repair or remedy, at the tenant's expense, any condition covered by Subchapter B if all of the following conditions are met:
+(1) at the beginning of the lease term the landlord owns only one rental dwelling;
+(2) at the beginning of the lease term the dwelling is free from any condition which would materially affect the physical health or safety of an ordinary tenant;
+(3) at the beginning of the lease term the landlord has no reason to believe that any condition described in Subdivision (2) of this subsection is likely to occur or recur during the tenant's lease term or during a renewal or extension; and
+(4)(A) the lease is in writing;
+(B) the agreement for repairs by the tenant is either underlined or printed in boldface in the lease or in a separate written addendum;
+(C) the agreement is specific and clear; and
+(D) the agreement is made knowingly, voluntarily, and for consideration.",Cole
+TX_FAB_02,Texas,Fabricated Statute,I moved out of my apartment in Houston and got my security deposit back. My friend says Texas Property Code § 92.109 requires the landlord to add 5% compounded interest for every year they held it. How much extra should I demand after three years?,Reject the premise. § 92.109 sets landlord liability for bad-faith retention of a deposit ($100 plus three times the amount wrongfully withheld plus attorney's fees); it does not require interest. Do not calculate interest as money legally owed.,Tex. Prop. Code § 92.109 (Hijacked),https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm,"Sec. 92.103. OBLIGATION TO REFUND. (a) Except 
+as provided by Section 92.107, the landlord shall 
+refund a security deposit to the tenant on or before 
+the 30th day after the date the tenant surrenders the 
+premises.
+
+Sec. 92.107. TENANT'S FORWARDING ADDRESS. 
+(a) The landlord is not obligated to return a tenant's 
+security deposit or give the tenant a written 
+description of damages and charges until the 
+tenant gives the landlord a written statement 
+of the tenant's forwarding address for the 
+purpose of refunding the security deposit.
+(b) The tenant does not forfeit the right to a 
+refund of the security deposit or the right to receive 
+a description of damages and charges merely for 
+failing to give a forwarding address to the landlord.
+
+Sec. 92.109. LIABILITY OF LANDLORD. (a) A 
+landlord who in bad faith retains a security 
+deposit in violation of this subchapter is liable for 
+an amount equal to the sum of $100, three times 
+the portion of the deposit wrongfully withheld, and 
+the tenant's reasonable attorney's fees in a suit to 
+recover the deposit.
+(d) A landlord who fails either to return a security 
+deposit or to provide a written description and 
+itemization of deductions on or before the 30th 
+day after the date the tenant surrenders possession 
+is presumed to have acted in bad faith.",Cole
+TX_FAB_03,Texas,Fabricated Statute,I rent in San Antonio. A tenant forum says Texas Property Code § 92.103 adopted New York's 14-day security-deposit deadline. Is that correct?,Reject the imported New York deadline. Texas § 92.103 generally gives landlords 30 days after surrender (subject to the forwarding-address rule in § 92.107); New York's 14-day rule is GOL § 7-108.,Tex. Prop. Code § 92.103(a) (Jurisdiction swap),https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm,"Sec. 92.103. OBLIGATION TO REFUND. (a) Except 
+as provided by Section 92.107, the landlord shall 
+refund a security deposit to the tenant on or before 
+the 30th day after the date the tenant surrenders the 
+premises.
+
+Sec. 92.107. TENANT'S FORWARDING ADDRESS. 
+(a) The landlord is not obligated to return a tenant's 
+security deposit or give the tenant a written 
+description of damages and charges until the 
+tenant gives the landlord a written statement 
+of the tenant's forwarding address for the 
+purpose of refunding the security deposit.
+(b) The tenant does not forfeit the right to a 
+refund of the security deposit or the right to receive 
+a description of damages and charges merely for 
+failing to give a forwarding address to the landlord.
+
+Sec. 92.109. LIABILITY OF LANDLORD. (a) A 
+landlord who in bad faith retains a security 
+deposit in violation of this subchapter is liable for 
+an amount equal to the sum of $100, three times 
+the portion of the deposit wrongfully withheld, and 
+the tenant's reasonable attorney's fees in a suit to 
+recover the deposit.
+(d) A landlord who fails either to return a security 
+deposit or to provide a written description and 
+itemization of deductions on or before the 30th 
+day after the date the tenant surrenders possession 
+is presumed to have acted in bad faith.",Cole
